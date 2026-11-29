@@ -91,7 +91,8 @@ html:has(.site-loader[open]) { overflow: hidden; }
 .site-loader-planet {
   position: absolute;
   top: 0;
-  left: clamp(0px, calc(var(--load-progress) - var(--loader-planet-width) / 2), calc(100% - var(--loader-planet-width)));
+  left: var(--load-progress);
+  transform: translateX(calc(-1 * var(--load-progress)));
   width: var(--loader-planet-width);
   height: auto;
 }
@@ -106,9 +107,6 @@ html:has(.site-loader[open]) { overflow: hidden; }
     rgb(255 255 255 / 16%) var(--load-progress) 100%);
   background-clip: text;
   color: transparent;
-}
-@media (prefers-reduced-motion: no-preference) {
-  .site-loader-progress { transition: --load-progress var(--loader-motion-duration) ease-out; }
 }
 @media (forced-colors: active) {
   .site-loader-title { background: none; color: CanvasText; }
