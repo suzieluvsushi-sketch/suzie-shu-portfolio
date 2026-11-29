@@ -314,6 +314,7 @@ html:has(.site-loader[open]) { overflow: hidden; }
 .intro-description { position: relative; top: -4px; }
 .intro-description h1 {
   position: relative;
+  isolation: isolate;
   display: flex;
   justify-content: space-between;
   gap: 4px;
@@ -343,7 +344,7 @@ html:has(.site-loader[open]) { overflow: hidden; }
   font-variation-settings: "wdth" 100, "YAXS" 400;
 }
 
-.about-script { position: absolute; top: -25px; left: 147px; width: 184.36px; }
+.about-script { position: absolute; z-index: -1; top: -25px; left: 147px; width: 184.36px; }
 
 .skill-list, .skill-play-controls {
   color: rgb(52 44 41 / 88%);
