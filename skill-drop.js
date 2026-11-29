@@ -20,7 +20,7 @@
   const maxSteps = 120 * 7;
   const dropPlaybackRate = .86;
   const AudioContextClass = window.AudioContext ?? window.webkitAudioContext;
-  const noteVolume = .3592512;
+  const noteVolume = .43110144;
   // MIDI pitches from the supplied C-major score, one row per four measures.
   // The pointer sets the rhythm, so rests and tied continuations have no separate strike.
   const melody = [
