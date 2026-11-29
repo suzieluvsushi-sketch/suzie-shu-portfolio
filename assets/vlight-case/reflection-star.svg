@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="95.625" height="95.625" viewBox="0 0 95.625 95.625" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 13">
+<g id="Ellipse 1" filter="url(#filter0_f_0_8)">
+<circle cx="47.8125" cy="47.8125" r="14.0625" fill="#F198FF"/>
+</g>
+<g id="star">
+<path id="star_2" opacity="0.95" d="M47.812 31.0723L47.8448 31.2864C49.1618 39.8763 55.9492 46.5901 64.553 47.8133C55.9492 49.0366 49.1618 55.7504 47.8448 64.3403L47.812 64.5544L47.7791 64.3403C46.4621 55.7504 39.6747 49.0366 31.0709 47.8133C39.6747 46.5901 46.4621 39.8763 47.7791 31.2864L47.812 31.0723Z" fill="white"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_8" x="0" y="0" width="95.625" height="95.625" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="16.875" result="effect1_foregroundBlur_0_8"/>
+</filter>
+</defs>
+</svg>

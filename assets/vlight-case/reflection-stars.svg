@@ -1,0 +1,30 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1333.52" height="421.776" viewBox="0 0 1333.52 421.776" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="stars">
+<g id="Vector" opacity="0.5" filter="url(#filter0_f_0_28)">
+<path d="M1181.86 293.716C1181.82 293.496 1181.92 293.277 1182.12 293.171L1183.99 292.158L1184.3 290.053C1184.34 289.833 1184.51 289.658 1184.72 289.619C1184.94 289.58 1185.16 289.686 1185.27 289.882L1186.28 291.753L1188.39 292.065C1188.61 292.098 1188.78 292.268 1188.82 292.487C1188.86 292.707 1188.75 292.926 1188.56 293.032L1186.69 294.046L1186.37 296.15C1186.34 296.371 1186.17 296.545 1185.95 296.584C1185.73 296.623 1185.51 296.517 1185.41 296.321L1184.39 294.45L1182.29 294.138C1182.07 294.105 1181.9 293.935 1181.86 293.716Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+</g>
+<path id="Vector_2" opacity="0.8" d="M549.116 420.731C548.811 420.797 548.499 420.66 548.34 420.392L546.823 417.828L543.862 417.503C543.552 417.469 543.298 417.241 543.232 416.936C543.167 416.631 543.303 416.318 543.572 416.16L546.135 414.643L546.46 411.681C546.494 411.371 546.723 411.118 547.027 411.052C547.332 410.986 547.645 411.123 547.804 411.391L549.321 413.955L552.282 414.28C552.592 414.314 552.846 414.542 552.911 414.847C552.977 415.152 552.841 415.465 552.572 415.624L550.008 417.141L549.684 420.102C549.65 420.412 549.421 420.665 549.116 420.731Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+<circle id="Ellipse 254" opacity="0.5" cx="331.018" cy="279.81" r="2.09105" fill="white"/>
+<circle id="Ellipse 255" opacity="0.66" cx="1059.81" cy="279.839" r="2.09105" fill="white"/>
+<circle id="Ellipse 257" opacity="0.66" cx="1224.38" cy="139.308" r="2.09105" fill="white"/>
+<circle id="Ellipse 258" cx="751.694" cy="367.013" r="2.09105" fill="white"/>
+<circle id="Ellipse 260" opacity="0.66" cx="1007.74" cy="371.31" r="1.87878" fill="white"/>
+<circle id="Ellipse 262" opacity="0.5" cx="1332.39" cy="1.13376" r="0.75" stroke-width="0.75" stroke="white"/>
+<circle id="Ellipse 261" opacity="0.66" cx="892.365" cy="123.235" r="1.71755" fill="white"/>
+<g id="Vector_3" opacity="0.3" filter="url(#filter1_f_0_28)">
+<path d="M12.5994 378.259C12.4485 378.581 12.1089 378.769 11.7563 378.728L8.38817 378.331L6.04982 380.787C5.80503 381.044 5.42316 381.116 5.10179 380.965C4.78043 380.814 4.59169 380.475 4.63324 380.122L5.03008 376.754L2.57369 374.416C2.31654 374.171 2.24488 373.789 2.39579 373.468C2.54671 373.146 2.88632 372.957 3.23892 372.999L6.60704 373.396L8.94538 370.939C9.19017 370.682 9.57205 370.611 9.89341 370.762C10.2148 370.913 10.4035 371.252 10.362 371.605L9.96513 374.973L12.4215 377.311C12.6787 377.556 12.7503 377.938 12.5994 378.259Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_28" x="1181.38" y="289.146" width="7.91181" height="7.91175" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="0.232805" result="effect1_foregroundBlur_0_28"/>
+</filter>
+<filter id="filter1_f_0_28" x="0.943504" y="369.309" width="13.1082" height="13.1082" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="0.687019" result="effect1_foregroundBlur_0_28"/>
+</filter>
+</defs>
+</svg>

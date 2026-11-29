@@ -1,0 +1,1078 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Suzie Shu’s design portfolio and selected work in UX, UI, AI-native design, and design engineering.">
+  <title>Suzie Shu — Design Portfolio</title>
+  <link rel="icon" href="assets/portrait-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=170">
+  <script src="page-loader.js" defer></script>
+  <script src="site-nav.js?v=2" defer></script>
+  <script src="project-carousel.js?v=16" defer></script>
+  <script src="project-hover.js?v=2" defer></script>
+  <script src="project-dialog.js?v=29" defer></script>
+  <script src="assets/matter-0.20.0.min.js" defer></script>
+  <script src="assets/skill-guitar-samples.js" defer></script>
+  <script src="skill-drop.js?v=51" defer></script>
+  <script src="scroll-reveal.js" defer></script>
+  <script src="contact.js?v=6" defer></script>
+</head>
+<body id="top">
+  <dialog class="site-loader" aria-label="Loading portfolio">
+    <div class="site-loader-content">
+      <img class="site-loader-planet" src="assets/loading-planet.svg" width="100" height="68" alt="">
+      <div class="site-loader-progress" role="progressbar" aria-label="Page loading progress" aria-valuenow="0">
+        <p class="site-loader-title">*Design Portfolio*</p>
+        <p class="site-loader-percentage">0%</p>
+      </div>
+    </div>
+  </dialog>
+  <header class="site-header">
+    <span class="site-header-blur" aria-hidden="true"></span>
+    <div class="site-header-inner">
+      <div class="wordmark"><strong>*Design Portfolio</strong><span>_Suzie SHU</span></div>
+      <nav aria-label="Main navigation">
+        <a href="#work"><span class="nav-label">My Work</span></a>
+        <a href="#contact"><span class="nav-label">Contact</span></a>
+        <div class="resume-nav-item">
+          <a href="https://www.figma.com/design/H9X4eEyrr4QuiglTPCLPsl/cv?node-id=49-12" aria-describedby="resume-tooltip"><span class="nav-label">Resume</span></a>
+          <span class="resume-tooltip" id="resume-tooltip" role="tooltip">This page is still in the works. I’d be happy to email you my resume on request.</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <div class="hero">
+    <div class="hero-backdrop" aria-hidden="true">
+      <img class="hero-background-image" src="assets/hero-bg-full.png" width="1878" height="922" alt="">
+      <img class="planet" src="assets/planet.svg?v=2" alt="">
+      <div class="hero-floor-geometry"></div>
+    </div>
+    <section class="introduction" aria-labelledby="intro-title">
+      <figure class="portrait-composition">
+        <div class="portrait-stage">
+          <div class="portrait-post">
+            <div class="post-profile">
+              <span class="post-logo"><img src="assets/portrait-logo.svg" alt=""></span>
+              <span><strong>Suzie Shu</strong><small>Guang Dong, China</small></span>
+            </div>
+            <div class="post-photo">
+              <img src="assets/portrait.png" alt="Suzie Shu standing beside a railing">
+            </div>
+            <div class="post-toolbar" aria-hidden="true">
+              <img src="assets/heart.svg" alt="">
+              <img src="assets/comment.svg" alt="">
+              <img src="assets/share.svg" alt="">
+              <img class="bookmark" src="assets/bookmark.svg" alt="">
+            </div>
+          </div>
+          <div class="portrait-overlays" aria-hidden="true">
+            <div class="cursor-pair cursor-pair-design">
+              <img class="cursor cursor-hand" src="assets/cursor-hand.svg" alt="">
+              <span class="sticker sticker-design">Design Lover!</span>
+            </div>
+            <div class="cursor-pair cursor-pair-ux">
+              <img class="cursor cursor-ux" src="assets/cursor-ux.svg" alt="">
+              <span class="sticker sticker-ux">UX/UI/AI</span>
+            </div>
+            <div class="cursor-pair cursor-pair-research">
+              <img class="cursor cursor-research" src="assets/cursor-research.svg" alt="">
+              <span class="sticker sticker-research">Researcher</span>
+            </div>
+          </div>
+        </div>
+      </figure>
+      <div class="intro-copy">
+        <div class="intro-description" data-scroll-reveal>
+          <img class="about-script" src="assets/about-script.svg" alt="">
+          <h1 id="intro-title"><span>Hi :) ,</span> <span>I’m S<span class="intro-pixel">u</span>zie!</span></h1>
+          <p><em>A logical perfectionist</em> dedicated to simplifying complexity.        <em>A passionate designer</em> with deep empathy and a proactive spirit.</p>
+        </div>
+        <div class="skill-play-controls">
+          <p class="skill-play-hint"><span aria-hidden="true">←</span>(Hover to play)</p>
+          <div class="skill-instrument-picker" role="group" aria-label="Instrument">
+            <button class="skill-tone-button" type="button" aria-label="Switch tone" aria-describedby="skill-current-tone">
+              <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2 4 6l4 4"/></svg>
+              <span class="skill-instrument-name" id="skill-current-tone" aria-live="polite">Guitar</span>
+              <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 2 4 4-4 4"/></svg>
+              <span class="skill-tone-tooltip" aria-hidden="true">Switch tone</span>
+            </button>
+            <button class="skill-mute" type="button" aria-label="Mute skill sounds" aria-pressed="true">
+              <svg aria-hidden="true" width="15" height="15" viewBox="0 0 20 20">
+                <defs>
+                  <mask id="skill-speaker-cutout">
+                    <rect width="20" height="20" fill="white"/>
+                    <path d="m3 3 14 14" stroke="black" stroke-width="4" stroke-linecap="round"/>
+                  </mask>
+                </defs>
+                <path class="skill-speaker" fill="currentColor" d="M2 7h4l5-4v14l-5-4H2a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Z"/>
+                <path class="skill-speaker-wave" d="M14 6a5.6 5.6 0 0 1 0 8m2.5-10a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                <path class="skill-speaker-slash" d="m3 3 14 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <ul class="skill-list" id="design-skills" role="list" aria-label="Design skills">
+          <li class="skill-with-icon"><span class="skill-emoji" aria-hidden="true">🧑</span><span>User-centered</span></li>
+          <li class="skill-with-icon">
+            <img src="assets/skill-figma.svg" width="16" height="24" alt="" draggable="false">
+            <span>Figma</span>
+          </li>
+          <li class="skill-with-icon"><span class="skill-emoji" aria-hidden="true">🤖</span><span>Agent UX</span></li>
+          <li>AI-Native Workflow</li>
+          <li class="skill-with-icon">
+            <img src="assets/skill-codex.svg" width="24" height="24" alt="" draggable="false">
+            <span>Codex</span>
+          </li>
+          <li class="skill-with-icon">
+            <img src="assets/skill-max.png" width="24" height="24" alt="" draggable="false">
+            <span>Max/msp/jitter</span>
+          </li>
+          <li class="skill-with-icon"><span class="skill-emoji" aria-hidden="true">🔎</span><span>Design Research</span></li>
+          <li class="skill-with-icon"><span class="skill-emoji" aria-hidden="true">🧩</span><span>Design System</span></li>
+          <li>HTML/CSS</li>
+          <li>Usability Testing</li>
+          <li>Design Engineering</li>
+          <li class="skill-with-icon"><span class="skill-emoji" aria-hidden="true">✨</span><span>Creative Coding</span></li>
+        </ul>
+      </div>
+    </section>
+  </div>
+  <span class="skill-sound-tooltip" aria-hidden="true">click to enable sound</span>
+
+  <main>
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="work-heading" data-scroll-reveal>
+        <h2 id="work-title">My Selected W<span>o</span>rk<img src="assets/work-script.svg" alt=""></h2>
+      </div>
+      <div class="project-grid" id="work-carousel" data-start-project="vlight" data-scroll-reveal>
+        <article class="project">
+          <a class="project-link" href="https://www.figma.com/design/g7uPofgwzK9ELL6JiqzEVf/portfolio_website?node-id=3-15674" aria-labelledby="vlight-title" aria-haspopup="dialog" data-project-dialog="vlight">
+            <div class="project-content">
+              <div class="project-art vlight-art">
+                <img src="assets/vlight.png" alt="Laptop displaying the Vlight AI website">
+              </div>
+              <div class="project-summary">
+                <h3 id="vlight-title">Vlight AI</h3>
+                <p>Designing AI products from Idea to physical product in 7 days</p>
+              </div>
+              <ul class="project-tags" aria-label="Vlight AI disciplines">
+                <li>Agent UX Design</li><li>AI-Native</li><li>Design Engineering</li><li>ToC</li><li>Web</li>
+              </ul>
+            </div>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-link" href="https://www.figma.com/design/g7uPofgwzK9ELL6JiqzEVf/portfolio_website?node-id=3-21492" aria-labelledby="deen-title" aria-haspopup="dialog" data-project-dialog="deen">
+            <div class="project-content">
+              <div class="project-art deen-art">
+                <img src="assets/deen-cover-4x.png" alt="Deen App artwork showing a woman using her phone">
+              </div>
+              <div class="project-summary">
+                <h3 id="deen-title">Deen App</h3>
+                <p>Creating a new lifestyle for the young Muslim community</p>
+              </div>
+              <ul class="project-tags" aria-label="Deen App disciplines">
+                <li>Cross-Culture</li><li>Fin-Tech</li><li>UXUI Strategy</li><li>Live</li><li>ToC</li>
+              </ul>
+            </div>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-link" href="https://www.figma.com/design/g7uPofgwzK9ELL6JiqzEVf/portfolio_website?node-id=40000100-42427" aria-labelledby="cms-title" aria-haspopup="dialog" data-project-dialog="deen-cms">
+            <div class="project-content">
+              <div class="project-art cms-art">
+                <img src="assets/cms-cover-4x.png" alt="Deen content management system on a laptop and a phone">
+              </div>
+              <div class="project-summary">
+                <h3 id="cms-title">Deen CMS System</h3>
+                <p>A multi-region CMS designed for Deen App</p>
+              </div>
+              <ul class="project-tags" aria-label="Deen CMS disciplines">
+                <li>Enterprise UX</li><li>CMS</li><li>Internal Tool</li><li>Platform</li><li>ToB</li>
+              </ul>
+            </div>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-link" href="#thunder-guitar-dialog" aria-labelledby="thunder-guitar-title" aria-haspopup="dialog" data-project-dialog="thunder-guitar">
+            <div class="project-content">
+              <div class="project-art air-guitar-art" aria-hidden="true">
+                <img class="air-guitar-background" src="assets/air-guitar-background.png" alt="" decoding="async">
+                <img class="air-guitar-phone" src="assets/air-guitar-phone.png" alt="" decoding="async">
+              </div>
+              <div class="project-summary">
+                <h3 id="thunder-guitar-title">Air Guitar</h3>
+                <p>Wearable instrument for guitar beginners.</p>
+              </div>
+              <ul class="project-tags" aria-label="Air Guitar disciplines">
+                <li>Physical Computing</li><li>Sound Design</li><li>Max/msp/jitter</li><li>Creative coding</li>
+              </ul>
+            </div>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-link" href="#creative-coding-dialog" aria-labelledby="creative-coding-title" aria-haspopup="dialog" data-project-dialog="creative-coding">
+            <div class="project-content">
+              <div class="project-art creative-coding-cover" aria-hidden="true">
+                <img src="assets/creative-coding/neon-soundwave-thumb.png" width="1280" height="1124" alt="" decoding="async">
+                <img src="assets/creative-coding/space-invaders-thumb.png" width="1154" height="1030" alt="" decoding="async">
+                <span></span><span></span>
+              </div>
+              <div class="project-summary">
+                <h3 id="creative-coding-title">Creative Coding Projects</h3>
+                <p>A series of experimental projects using creative coding tools.</p>
+              </div>
+              <ul class="project-tags" aria-label="Creative Coding disciplines">
+                <li>Audio-visualization</li><li>Animation</li><li>Max/msp/jitter</li>
+              </ul>
+            </div>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-link" href="https://www.figma.com/design/g7uPofgwzK9ELL6JiqzEVf/portfolio_website?node-id=40000107-42429" aria-labelledby="papers-title" aria-haspopup="dialog" data-project-dialog="papers">
+            <div class="project-content">
+              <div class="project-art papers-art">
+                <div class="paper-back" aria-hidden="true"></div>
+                <div class="paper-front">
+                  <img src="assets/papers.png" alt="First page of a published research paper">
+                  <i aria-hidden="true"></i><i aria-hidden="true"></i>
+                </div>
+              </div>
+              <div class="project-summary">
+                <h3 id="papers-title">Published Research Papers</h3>
+                <p>Two published papers based on my early research work.</p>
+              </div>
+              <ul class="project-tags" aria-label="Research paper disciplines">
+                <li>Design Research</li><li>SCI Paper</li><li>Academic achievement</li>
+              </ul>
+            </div>
+          </a>
+        </article>
+      </div>
+      <div class="project-grid" id="work-all" role="group" aria-label="All projects" tabindex="-1" hidden></div>
+      <button class="work-view-toggle" type="button" aria-expanded="false" aria-controls="work-all" hidden>
+        <span>View All</span>
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m4 6 4 4 4-4"/></svg>
+      </button>
+    </section>
+  </main>
+
+  <footer class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="contact-inner">
+      <div class="contact-copy">
+        <div class="contact-heading" data-scroll-reveal>
+          <h2 id="contact-title">Thank y<span>o</span>u<br>&amp; C<span>o</span>ntact</h2>
+          <p>Feel free to contact me anytime.</p>
+          <img src="assets/footer-logo.svg" alt="">
+        </div>
+        <address class="contact-methods" data-scroll-reveal>
+          <div class="contact-method">
+            <img src="assets/footer-email.svg" alt="">
+            <button class="contact-details contact-copy-button" type="button" data-copy="coco0406@hotmail.com" aria-describedby="contact-copy-hint">
+              <strong>Email</strong>
+              <span class="contact-value">coco0406@hotmail.com</span>
+              <span class="copy-tooltip" aria-hidden="true">Copy</span>
+            </button>
+          </div>
+          <button class="contact-method contact-wechat contact-copy-button" type="button" data-copy="61413138" aria-describedby="contact-copy-hint">
+            <img src="assets/footer-wechat.svg" alt="">
+            <span class="contact-details"><strong>Wechat →</strong><span class="contact-value">61413138</span></span>
+            <span class="copy-tooltip" aria-hidden="true">Copy</span>
+          </button>
+          <div class="contact-method contact-phone">
+            <img src="assets/footer-phone.svg" alt="">
+            <div class="contact-details">
+              <strong>Phone</strong>
+              <div class="phone-numbers">
+                <button class="contact-value contact-copy-button" type="button" data-copy="+8615348890406" aria-describedby="contact-copy-hint">
+                  +86 15348890406 (Mainland)
+                  <span class="copy-tooltip" aria-hidden="true">Copy</span>
+                </button>
+                <button class="contact-value contact-copy-button" type="button" data-copy="+85267636148" aria-describedby="contact-copy-hint">
+                  +852 67636148 (Hong Kong)
+                  <span class="copy-tooltip" aria-hidden="true">Copy</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </address>
+        <span class="contact-copy-announcement" id="contact-copy-hint">Copies to clipboard.</span>
+        <span class="contact-copy-announcement" id="contact-copy-status" role="status"></span>
+      </div>
+      <figure class="wechat-qr" id="wechat-qr" data-scroll-reveal>
+        <div class="qr-card-art">
+          <img class="qr-image" src="assets/wechat.jpg" alt="Suzie Shu’s WeChat QR code">
+          <div class="qr-mask qr-mask-top"></div>
+          <div class="qr-mask qr-mask-bottom"></div>
+        </div>
+        <img class="contact-script" src="assets/footer-script.svg" alt="">
+      </figure>
+    </div>
+    <div class="footer-meta" data-scroll-reveal>
+      <span>© 2026 Suzie SHU</span>
+      <span>Designer</span>
+    </div>
+  </footer>
+
+  <dialog class="project-dialog" id="vlight-dialog" aria-label="Vlight AI case study">
+    <nav class="project-dialog-nav" aria-label="Case study navigation">
+      <form method="dialog">
+        <button class="project-dialog-action project-dialog-close" type="submit" aria-label="Close case study" autofocus>
+          <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12m0-12L6 18"/></svg>
+        </button>
+      </form>
+      <div class="project-dialog-switcher">
+        <div class="project-dialog-preview-anchor">
+          <a class="project-dialog-action" href="https://www.figma.com/design/g7uPofgwzK9ELL6JiqzEVf/portfolio_website?node-id=40000107-42429" aria-label="Previous project: Published Research Papers" aria-haspopup="dialog" data-project-dialog="papers">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg>
+            <span class="project-dialog-tooltip" aria-hidden="true">Previous project</span>
+          </a>
+          <div class="project-dialog-preview project-art papers-art" aria-hidden="true">
+            <div class="paper-back"></div>
+            <div class="paper-front">
+              <img src="assets/papers.png" alt="" decoding="async">
+              <i></i><i></i>
+            </div>
+          </div>
+        </div>
+        <div class="project-dialog-preview-anchor">
+          <a class="project-dialog-action" href="https://www.figma.com/design/g7uPofgwzK9ELL6JiqzEVf/portfolio_website?node-id=3-21492" aria-label="Next project: Deen App" aria-haspopup="dialog" data-project-dialog="deen">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+            <span class="project-dialog-tooltip" aria-hidden="true">Next project</span>
+          </a>
+          <img class="project-dialog-preview" src="assets/deen-cover-4x.png" width="200" height="200" alt="" decoding="async">
+        </div>
+      </div>
+    </nav>
+    <div class="project-dialog-scroll" role="region" aria-label="Case study pages" tabindex="0">
+      <div class="project-case-study">
+        <section class="vlight-case-cover t-stagger" aria-labelledby="vlight-cover-title">
+          <div class="vlight-cover-visual">
+            <img class="vlight-cover-laptop" src="assets/vlight-case/cover-laptop-2x.png" width="1938" height="1620" decoding="async" alt="Laptop displaying the Vlight AI website">
+          </div>
+          <span class="vlight-cover-number t-stagger-line" aria-hidden="true">P1</span>
+          <div class="vlight-cover-logo t-stagger-line" role="img" aria-label="VLight.AI">
+            <img src="assets/vlight-case/cover-logo-icon.svg?v=2" alt="">
+            <img src="assets/vlight-case/cover-logo-wordmark.svg?v=2" alt="">
+            <img src="assets/vlight-case/cover-logo-ai.svg?v=2" alt="">
+          </div>
+          <div class="vlight-cover-copy">
+            <h2 class="vlight-cover-title t-stagger-line" id="vlight-cover-title" aria-label="From idea to Product">
+              <img src="assets/vlight-case/cover-from.svg" alt="">
+              <img src="assets/vlight-case/cover-idea-to-product.svg" alt="">
+            </h2>
+            <p class="vlight-cover-subtitle t-stagger-line t-stagger-line--2">Designing an AI-Native Hardware Creation Experience</p>
+            <ul class="vlight-cover-tags t-stagger-line t-stagger-line--3" aria-label="Disciplines" role="list">
+              <li>Agent UX</li>
+              <li>Design Engineering</li>
+              <li>AI-Native Product</li>
+            </ul>
+            <dl class="vlight-cover-facts t-stagger-line t-stagger-line--4">
+              <div><dt>My Role</dt><dd>Sole Designer</dd></div>
+              <div><dt>Stage</dt><dd>From 0 to 1</dd></div>
+              <div><dt>Timeline</dt><dd>2025-2026</dd></div>
+            </dl>
+          </div>
+        </section>
+        <!-- Slice bounds are vertical pixel coordinates in the original 2× exports. -->
+        <figure class="vlight-case-module vlight-case-module--layered" style="--slice-start: 0; --slice-end: 1470">
+          <div class="vlight-case-layer vlight-case-layer--journey" style="--layer-left: 0; --layer-top: 910; --layer-right: 1350; --layer-bottom: 1140">
+            <svg class="vlight-journey-art" viewBox="0 0 1440 735" role="img" aria-label="Hardware development journey, from idea to mass production and delivery. Vlight focuses on early exploration.">
+              <defs>
+                <mask id="vlight-journey-reveal" maskUnits="userSpaceOnUse" x="0" y="0" width="1440" height="735" style="mask-type: alpha">
+                  <path fill="white" d="M0 0H675V425H0Z M1140 470H1440V630H1140Z"/>
+                  <!-- Each pair includes the original nodes, labels, and connecting lines. -->
+                  <g class="vlight-journey-steps" fill="white">
+                    <g style="--pair: 0">
+                      <rect x="110" y="425" width="92" height="144"/>
+                      <rect x="201" y="425" width="102" height="144"/>
+                    </g>
+                    <g style="--pair: 1">
+                      <rect x="302" y="425" width="100" height="144"/>
+                      <rect x="401" y="425" width="102" height="144"/>
+                    </g>
+                    <g style="--pair: 2">
+                      <rect x="502" y="425" width="87" height="144"/>
+                      <path d="M588 425H676V642H110V568H588Z"/>
+                    </g>
+                    <g style="--pair: 3">
+                      <path d="M675 428H765V466H1141V569H675Z"/>
+                      <rect x="764" y="380" width="377" height="87"/>
+                    </g>
+                    <g style="--pair: 4">
+                      <rect x="850" y="298" width="291" height="83"/>
+                      <rect x="890" y="203" width="251" height="96"/>
+                    </g>
+                    <g style="--pair: 5">
+                      <rect x="900" y="137" width="241" height="67"/>
+                      <rect x="900" y="40" width="241" height="98"/>
+                    </g>
+                  </g>
+                </mask>
+              </defs>
+              <image href="assets/vlight-case/opening-overview.png" width="1440" height="2017" mask="url(#vlight-journey-reveal)"/>
+            </svg>
+          </div>
+        </figure>
+        <figure class="vlight-case-module" style="--slice-start: 1470; --slice-end: 2020">
+          <img class="t-panel-slide" src="assets/vlight-case/opening-overview.png" width="2880" height="4034" loading="lazy" decoding="async" alt="Vlight is dedicated to accelerating early exploration in hardware development.">
+        </figure>
+        <figure class="vlight-case-module vlight-case-module--layered" style="--slice-start: 2020; --slice-end: 4034" role="img" aria-label="How Vlight turns an idea into a structured product concept and connected deliverables.">
+          <img class="vlight-overview-decoration" src="assets/vlight-case/opening-overview.png" width="2880" height="4034" loading="lazy" decoding="async" alt="">
+          <div class="vlight-case-layer vlight-case-layer--group" style="--layer-left: 0; --layer-top: 342; --layer-right: 2880; --layer-bottom: 1465">
+            <div class="vlight-case-group t-panel-slide">
+              <div class="vlight-case-crop" style="--crop-top: 342; --layer-left: 855; --layer-right: 2035; --crop-height: 408">
+                <img src="assets/vlight-case/opening-overview.png" width="2880" height="4034" loading="lazy" decoding="async" alt="">
+              </div>
+              <div class="vlight-case-crop vlight-overview-diagram" style="--crop-top: 806; --layer-left: 215; --layer-right: 2680; --crop-height: 659">
+                <img src="assets/vlight-case/opening-overview.png" width="2880" height="4034" loading="lazy" decoding="async" alt="">
+              </div>
+            </div>
+          </div>
+        </figure>
+        <figure class="vlight-case-module" style="--slice-start: 0; --slice-end: 1945">
+          <img class="t-panel-slide" src="assets/vlight-case/opening-research.png" width="2880" height="5037" loading="lazy" decoding="async" alt="Roger Lee user persona, a hardware founder who needs to clarify a concept before pitching it to investors and suppliers.">
+        </figure>
+        <figure class="vlight-case-module" style="--slice-start: 1945; --slice-end: 3630">
+          <div class="vlight-research-art t-panel-slide">
+            <img src="assets/vlight-case/opening-research.png" width="2880" height="5037" loading="lazy" decoding="async" alt="Cross-stage research from user interviews, prototype testing, and a workshop.">
+          </div>
+          <div class="vlight-case-layer vlight-case-star" style="--layer-left: 1347.24; --layer-top: 1497.37; --layer-right: 1532.76; --layer-bottom: 1682.88" aria-hidden="true">
+            <img src="assets/vlight-case/research-star.svg" alt="">
+          </div>
+        </figure>
+        <figure class="vlight-case-module" style="--slice-start: 3630; --slice-end: 5037">
+          <img class="t-panel-slide" src="assets/vlight-case/opening-research.png" width="2880" height="5037" loading="lazy" decoding="async" alt="Three design insights from the research: clarify intent, preserve control, and build trust.">
+        </figure>
+        <figure class="vlight-case-module vlight-case-module--layered vlight-core-journey" style="--slice-start: 0; --slice-end: 1817" role="img" aria-label="The core journey, step 1: start with an idea.">
+          <img src="assets/vlight-case/core-journey-background.png?v=2" width="2880" height="1817" loading="lazy" decoding="async" alt="">
+          <div class="vlight-case-layer vlight-case-star" style="--layer-left: 2486; --layer-top: 156; --layer-right: 2692; --layer-bottom: 362" aria-hidden="true">
+            <img src="assets/vlight-case/core-journey-star.png" width="206" height="206" decoding="async" alt="">
+          </div>
+          <div class="vlight-case-layer vlight-case-layer--group" style="--layer-left: 0; --layer-top: 280; --layer-right: 2880; --layer-bottom: 1788">
+            <div class="vlight-case-group t-panel-slide">
+              <div class="vlight-case-crop" style="--crop-top: 280; --layer-left: 245; --layer-right: 1335; --crop-height: 455">
+                <img src="assets/vlight-case/opening-flow.png" width="2880" height="8717" loading="lazy" decoding="async" alt="">
+              </div>
+              <div class="vlight-case-crop" style="--crop-top: 925; --layer-left: 355; --layer-right: 850; --crop-height: 505">
+                <img src="assets/vlight-case/opening-flow.png" width="2880" height="8717" loading="lazy" decoding="async" alt="">
+              </div>
+              <div class="vlight-case-crop" style="--crop-top: 818; --layer-left: 1050; --layer-right: 2705; --crop-height: 970">
+                <img src="assets/vlight-case/opening-flow.png" width="2880" height="8717" loading="lazy" decoding="async" alt="">
+              </div>
+            </div>
+          </div>
+        </figure>
+        <figure class="vlight-case-module" style="--slice-start: 1817; --slice-end: 3228">
+          <div class="vlight-customisation t-panel-slide">
+            <img class="vlight-customisation-still" src="assets/vlight-case/opening-flow.png" width="2880" height="8717" loading="lazy" decoding="async" alt="Step 2: select Blue and Gloss, then choose Update preview. After a brief loading state, AIKO appears with a glossy sky-blue shell.">
+            <img class="vlight-demo-gif vlight-customisation-gif" data-src="assets/vlight-case/customisation-preview.gif?v=8" width="1758" height="1190" decoding="async" alt="">
+          </div>
+        </figure>
+        <figure class="vlight-case-module" style="--slice-start: 3228; --slice-end: 4880">
+          <img class="t-panel-slide" src="assets/vlight-case/opening-flow.png" width="2880" height="8717" loading="lazy" decoding="async" alt="Step 3: clarify the design through multi-angle and dimension views.">
+        </figure>
+        <figure class="vlight-case-module" style="--slice-start: 4880; --slice-end: 5977">
+          <img class="t-panel-slide" src="assets/vlight-case/opening-flow.png" width="2880" height="8717" loading="lazy" decoding="async" alt="Step 4: consolidate the product features and specifications.">
+        </figure>
+        <figure class="vlight-case-module" style="--slice-start: 5977; --slice-end: 7211">
+          <img class="t-panel-slide" src="assets/vlight-case/opening-flow.png" width="2880" height="8717" loading="lazy" decoding="async" alt="Step 5: create a concept video for pitches and market feedback.">
+        </figure>
+        <figure class="vlight-case-module" style="--slice-start: 7211; --slice-end: 8717">
+          <img class="t-panel-slide" src="assets/vlight-case/opening-flow.png" width="2880" height="8717" loading="lazy" decoding="async" alt="Step 6: review parts, sources and estimated costs.">
+        </figure>
+        <section class="vlight-case-chapter vlight-case-chapter--intent" aria-label="Clarify Intent: response design">
+          <img class="vlight-case-background vlight-intent-background" src="assets/vlight-case/intent-background.png?v=2" width="1440" height="3454" decoding="async" alt="">
+          <figure class="vlight-case-module vlight-case-module--layered" style="--slice-start: 0; --slice-end: 1720">
+            <div class="vlight-case-layer vlight-case-star" style="--layer-left: 1344.375; --layer-top: 139.966; --layer-right: 1535.625; --layer-bottom: 331.216" aria-hidden="true">
+              <img src="assets/vlight-case/intent-header-star.svg" width="96" height="96" alt="">
+            </div>
+            <div class="vlight-case-layer" style="--layer-left: 0; --layer-top: 408; --layer-right: 2880; --layer-bottom: 1305">
+              <img class="t-panel-slide" src="assets/vlight-case/intent-foreground.png" width="2880" height="6908" loading="lazy" decoding="async" alt="Clarify Intent: a four-step approach to designing agent responses, from classifying user intent to designing UI patterns.">
+            </div>
+          </figure>
+          <figure class="vlight-case-module" style="--slice-start: 1720; --slice-end: 3000">
+            <img class="t-panel-slide" src="assets/vlight-case/intent-foreground.png" width="2880" height="6908" loading="lazy" decoding="async" alt="Two conversational scenarios for the agent: a first request before product generation and an in-context request after it.">
+          </figure>
+          <figure class="vlight-case-module" style="--slice-start: 3000; --slice-end: 4660">
+            <img class="t-panel-slide" src="assets/vlight-case/intent-foreground.png" width="2880" height="6908" loading="lazy" decoding="async" alt="First Request: an intent routing diagram maps initial requests to different response strategies.">
+          </figure>
+          <figure class="vlight-case-module" style="--slice-start: 4660; --slice-end: 6908">
+            <div class="vlight-chapter-visual t-panel-slide">
+              <img src="assets/vlight-case/intent-foreground.png" width="2880" height="6908" loading="lazy" decoding="async" alt="In-Context Request: follow-up intents map to modular agent actions, including clarification, trade-off choices, version management and product updates.">
+              <a class="vlight-diagram-link" href="https://www.figma.com/design/taZYsmq3hvBer1XC3oZnos?node-id=25-10121" target="_blank" rel="noopener noreferrer" aria-label="View the full in-context intent diagram in Figma"></a>
+            </div>
+          </figure>
+        </section>
+        <section class="vlight-case-chapter" aria-label="Clarify Intent: UI examples">
+          <figure class="vlight-case-module" style="--slice-start: 0; --slice-end: 1770">
+            <div class="vlight-chapter-visual t-panel-slide">
+              <img src="assets/vlight-case/later-intent-examples.png?v=3" width="2880" height="4503" loading="lazy" decoding="async" alt="Example Prompts: clicking the robot dog card fills the input with an editable example prompt. The cursor then moves just below the input.">
+              <img class="vlight-demo-gif vlight-example-prompts-gif" data-src="assets/vlight-case/example-prompts.gif?v=2" width="1738" height="1000" decoding="async" alt="">
+            </div>
+          </figure>
+          <figure class="vlight-case-module" style="--slice-start: 1770; --slice-end: 2910">
+            <div class="vlight-chapter-visual t-panel-slide">
+              <img src="assets/vlight-case/later-intent-examples.png?v=3" width="2880" height="4503" loading="lazy" decoding="async" alt="Guided Questionnaire: the user types and sends a robot dog prompt. The form replaces the input, and the user selects Outdoor users and Easy setup.">
+              <img class="vlight-demo-gif vlight-questionnaire-gif" data-src="assets/vlight-case/guided-questionnaire.gif?v=3" width="1500" height="909" decoding="async" alt="">
+            </div>
+          </figure>
+          <figure class="vlight-case-module" style="--slice-start: 2910; --slice-end: 4503">
+            <img class="t-panel-slide" src="assets/vlight-case/later-intent-examples.png?v=3" width="2880" height="4503" loading="lazy" decoding="async" alt="Trade-off Choices help users set priorities before changing the design, such as compact size versus battery life.">
+          </figure>
+        </section>
+        <section class="vlight-case-chapter vlight-case-chapter--control" aria-label="Preserve Control: Customisation Panel">
+          <img class="vlight-case-background" src="assets/vlight-case/control-background.png?v=2" width="2880" height="8711" decoding="async" alt="">
+          <figure class="vlight-case-module vlight-case-module--control-hero" style="--slice-start: 0; --slice-end: 2145">
+            <div class="vlight-chapter-visual vlight-control-hero t-panel-slide">
+              <img class="vlight-control-copy" src="assets/vlight-case/control-foreground.png?v=4" width="2880" height="8711" loading="lazy" decoding="async" alt="Preserve Control: the Customisation Panel keeps variable AI-generated options clear and predictable.">
+              <img class="vlight-control-mockup" src="assets/vlight-case/control-floating-mockup.png?v=3" width="1786" height="1894" loading="lazy" decoding="async" alt="">
+            </div>
+            <div class="vlight-case-layer vlight-case-star" style="--layer-left: 1344.375; --layer-top: 139.966; --layer-right: 1535.625; --layer-bottom: 331.216" aria-hidden="true">
+              <img src="assets/vlight-case/control-header-star.svg" width="96" height="96" alt="">
+            </div>
+          </figure>
+          <figure class="vlight-case-module" style="--slice-start: 2145; --slice-end: 2775">
+            <img class="t-panel-slide" src="assets/vlight-case/control-foreground.png?v=4" width="2880" height="8711" loading="lazy" decoding="async" alt="The design workflow identifies content variations, defines reusable UI modules, encodes rules, tests the output and hands off the specification.">
+          </figure>
+          <figure class="vlight-case-module" style="--slice-start: 2775; --slice-end: 3840">
+            <img class="t-panel-slide" src="assets/vlight-case/control-foreground.png?v=4" width="2880" height="8711" loading="lazy" decoding="async" alt="Variable content, composable controls. Layer 1 retrieves configuration data.">
+          </figure>
+          <figure class="vlight-case-module" style="--slice-start: 3840; --slice-end: 5410">
+            <img class="t-panel-slide" src="assets/vlight-case/control-foreground.png?v=4" width="2880" height="8711" loading="lazy" decoding="async" alt="Layer 2 chooses controls for the data, including single selection, multiple selection, dropdown, colour selection, and numeric input.">
+          </figure>
+          <figure class="vlight-case-module" style="--slice-start: 5410; --slice-end: 6805">
+            <img class="t-panel-slide" src="assets/vlight-case/control-foreground.png?v=4" width="2880" height="8711" loading="lazy" decoding="async" alt="Layer 3 assembles the selected controls into the Customisation Panel.">
+          </figure>
+          <figure class="vlight-case-module" style="--slice-start: 6805; --slice-end: 8711">
+            <div class="vlight-chapter-visual vlight-control-files t-panel-slide">
+              <div class="vlight-case-layer vlight-control-folder" style="--layer-left: 680; --layer-top: 695; --layer-right: 2167; --layer-bottom: 1119" aria-hidden="true">
+                <div class="vlight-control-folder-pocket">
+                  <img src="assets/vlight-case/control-folder-back.svg" style="--folder-x: 18.56; --folder-y: 21.6; --folder-width: 724" width="724" height="274" decoding="async" alt="">
+                  <img class="vlight-control-document" src="assets/vlight-case/control-document-panel.svg" style="--folder-x: 22.74; --folder-y: 30.33; --folder-width: 320; --folded-x: 155; --folded-angle: 10deg" width="320" height="341" decoding="async" alt="">
+                  <img class="vlight-control-document" src="assets/vlight-case/control-document-interaction.svg" style="--folder-x: 237.58; --folder-y: 10.88; --folder-width: 285; --folded-x: 0; --folded-angle: 0deg" width="285" height="325" decoding="async" alt="">
+                  <img class="vlight-control-document" src="assets/vlight-case/control-document-tokens.svg" style="--folder-x: 417.62; --folder-y: 30.03; --folder-width: 320; --folded-x: -130; --folded-angle: -10deg" width="320" height="341" decoding="async" alt="">
+                </div>
+              </div>
+              <img class="vlight-control-copy" src="assets/vlight-case/control-foreground.png?v=4" width="2880" height="8711" loading="lazy" decoding="async" alt="Design decisions are encoded for the agent through panel UI specifications, interaction rules and design tokens.">
+            </div>
+          </figure>
+        </section>
+        <section class="vlight-case-chapter vlight-case-chapter--extension" aria-label="Transparency for Trust">
+          <img class="vlight-case-background" src="assets/vlight-case/transparency-background.png" width="2880" height="2220" loading="lazy" decoding="async" alt="">
+          <figure class="vlight-case-module" style="--slice-start: 0; --slice-end: 1000">
+            <img class="t-panel-slide" src="assets/vlight-case/transparency.png?v=2" width="2880" height="6603" loading="lazy" decoding="async" alt="Transparency for Trust. Designing transparency to build trust in the agent’s work.">
+            <div class="vlight-case-layer vlight-case-star" style="--layer-left: 1344; --layer-top: 136; --layer-right: 1536; --layer-bottom: 328" aria-hidden="true">
+              <img src="assets/vlight-case/transparency-star.png" width="192" height="192" decoding="async" alt="">
+            </div>
+          </figure>
+          <figure class="vlight-case-module" style="--slice-start: 1000; --slice-end: 2220">
+            <div class="vlight-chapter-visual t-panel-slide">
+              <img src="assets/vlight-case/transparency.png?v=2" width="2880" height="6603" loading="lazy" decoding="async" alt="Task progress lists six steps. Each changes from waiting to loading, then receives a green check when complete.">
+              <img class="vlight-demo-gif vlight-task-progress-gif" data-src="assets/vlight-case/task-progress.gif?v=2" width="704" height="389" decoding="async" alt="">
+            </div>
+          </figure>
+          <figure class="vlight-case-module" style="--slice-start: 2220; --slice-end: 3400">
+            <img class="t-panel-slide" src="assets/vlight-case/transparency.png?v=2" width="2880" height="6603" loading="lazy" decoding="async" alt="Inline citations and source previews let users inspect the information behind a generated answer.">
+          </figure>
+          <figure class="vlight-case-module" style="--slice-start: 3400; --slice-end: 4660">
+            <img class="t-panel-slide" src="assets/vlight-case/transparency.png?v=2" width="2880" height="6603" loading="lazy" decoding="async" alt="The Bill of Materials marks unsourced parts and links to familiar suppliers for reference prices.">
+          </figure>
+          <figure class="vlight-case-module" style="--slice-start: 4660; --slice-end: 6603">
+            <div class="vlight-chapter-visual t-panel-slide">
+              <img src="assets/vlight-case/transparency.png?v=2" width="2880" height="6603" loading="lazy" decoding="async" alt="When chat memory is full, the user selects Wrap up &amp; Start new chat. A loading screen gives way to an editable summary of product decisions.">
+              <img class="vlight-demo-gif vlight-chat-handoff-gif" data-src="assets/vlight-case/chat-handoff.gif?v=3" width="1938" height="857" decoding="async" alt="">
+            </div>
+          </figure>
+        </section>
+        <section class="vlight-case-chapter vlight-case-chapter--extension" aria-label="Design Engineering">
+          <img class="vlight-case-background" src="assets/vlight-case/design-engineering-background.png?v=2" width="2880" height="1620" loading="lazy" decoding="async" alt="">
+          <figure class="vlight-case-module" style="--slice-start: 0; --slice-end: 1620">
+            <img class="t-panel-slide" src="assets/vlight-case/design-engineering.png" width="2880" height="8030" loading="lazy" decoding="async" alt="Design Engineering. Preserve design intent through designer-led component engineering for AI.">
+            <div class="vlight-case-layer vlight-case-star" style="--layer-left: 1344; --layer-top: 136; --layer-right: 1536; --layer-bottom: 328" aria-hidden="true">
+              <img src="assets/vlight-case/design-engineering-star.png" width="192" height="192" decoding="async" alt="">
+            </div>
+            <div class="vlight-case-layer vlight-engineering-code" style="--layer-left: 710; --layer-top: 1188; --layer-right: 2170; --layer-bottom: 1620" aria-hidden="true">
+              <img src="assets/vlight-case/design-engineering-code.png" width="1460" height="432" decoding="async" alt="">
+            </div>
+          </figure>
+          <figure class="vlight-case-module" style="--slice-start: 1620; --slice-end: 3575">
+            <img class="t-panel-slide" src="assets/vlight-case/design-engineering.png" width="2880" height="8030" loading="lazy" decoding="async" alt="System overview showing how Figma assets, guidelines, skills, code validation and a reference website fit together.">
+          </figure>
+          <figure class="vlight-case-module" style="--slice-start: 3575; --slice-end: 5260">
+            <img class="t-panel-slide" src="assets/vlight-case/design-engineering.png" width="2880" height="8030" loading="lazy" decoding="async" alt="Visual assets, executable component code and a working website support interactive design review.">
+          </figure>
+          <figure class="vlight-case-module vlight-case-module--layered vlight-engineering-resources" style="--slice-start: 5260; --slice-end: 6524">
+            <img src="assets/vlight-case/design-engineering-resources-bg.png" width="2880" height="1264" loading="lazy" decoding="async" alt="Specify how AI should find and use design assets.">
+            <div class="vlight-case-layer" style="--layer-left: 0; --layer-top: 704; --layer-right: 2880; --layer-bottom: 1258">
+              <div class="vlight-case-group vlight-engineering-cards">
+                <img src="assets/vlight-case/design-engineering-guidelines.png" width="696" height="554" style="--card-left: 336; --card-width: 696; --card-order: 0" loading="lazy" decoding="async" alt="What to follow. AI-readable guidelines, shown in BUTTON-GUIDELINES.md.">
+                <img src="assets/vlight-case/design-engineering-registry.png" width="695" height="554" style="--card-left: 1115; --card-width: 695; --card-order: 1" loading="lazy" decoding="async" alt="Where to find. A Figma and code registry, shown in Kit/Registry.json.">
+                <img src="assets/vlight-case/design-engineering-skills.png" width="704" height="554" style="--card-left: 1904; --card-width: 704; --card-order: 2" loading="lazy" decoding="async" alt="How to build. The design kit and skills, shown in Design-builder/SKILL.md.">
+              </div>
+            </div>
+          </figure>
+          <figure class="vlight-case-module" style="--slice-start: 6524; --slice-end: 8030">
+            <div class="vlight-chapter-visual t-panel-slide">
+              <img src="assets/vlight-case/design-engineering.png" width="2880" height="8030" loading="lazy" decoding="async" alt="The Vlight design system website and kit bring foundations, components, guidelines and skills together.">
+              <a class="vlight-design-system-link" href="https://suzieluvsushi-sketch.github.io/vlight-design-system/" target="_blank" rel="noopener" aria-label="Explore the design system"></a>
+            </div>
+          </figure>
+        </section>
+        <section class="vlight-vivi-chapter" aria-label="Brand Character">
+          <figure class="vlight-case-module vlight-case-module--layered" style="--slice-start: 0; --slice-end: 1538">
+            <div class="vlight-vivi-scene">
+              <div class="vlight-case-layer vlight-case-star" style="--layer-left: 1344; --layer-top: 140; --layer-right: 1536; --layer-bottom: 332" aria-hidden="true">
+                <img src="assets/vlight-case/vivi-star.png?v=2" width="192" height="192" loading="lazy" decoding="async" alt="">
+              </div>
+              <div class="vlight-case-layer vlight-case-layer--group" style="--layer-left: 676; --layer-top: 388; --layer-right: 2204; --layer-bottom: 1206">
+                <img class="t-panel-slide vlight-vivi-layer-art" src="assets/vlight-case/vivi-intro.png?v=3" width="1528" height="818" loading="lazy" decoding="async" alt="Brand Character. Giving the product a playful, friendly character through AI-assisted design. From the VLight logo and its shape to Vivi the rabbit.">
+              </div>
+              <div class="vlight-case-layer vlight-case-layer--group" style="--layer-left: 0; --layer-top: 990; --layer-right: 1000; --layer-bottom: 1538">
+                <div class="vlight-case-group vlight-vivi-greeting">
+                  <div class="vlight-vivi-rise">
+                    <div class="vlight-vivi-character">
+                      <img class="vlight-vivi-body" src="assets/vlight-case/vivi-body.png?v=2" width="1024" height="1024" fetchpriority="low" decoding="async" alt="Vivi, a white rabbit character in a spacesuit, waves with her left hand.">
+                      <img class="vlight-vivi-hand" src="assets/vlight-case/vivi-hand.png?v=2" width="136" height="127" fetchpriority="low" decoding="async" alt="">
+                    </div>
+                    <img class="vlight-vivi-eyes" src="assets/vlight-case/vivi-eyes.png?v=2" width="63" height="54" fetchpriority="low" decoding="async" alt="">
+                  </div>
+                  <img class="vlight-vivi-bubble" src="assets/vlight-case/vivi-bubble.png?v=2" width="177" height="62" fetchpriority="low" decoding="async" alt="Hi! I am Vivi.">
+                </div>
+              </div>
+            </div>
+          </figure>
+          <figure class="vlight-case-module vlight-case-module--layered" style="--slice-start: 0; --slice-end: 1388">
+            <img src="assets/vlight-case/vivi-views.png?v=3" width="2880" height="1388" loading="lazy" decoding="async" alt="Multi-views. Heart colour changes with mood.">
+            <div class="vlight-case-layer vlight-case-layer--group" style="--layer-left: 896; --layer-top: 470; --layer-right: 1988; --layer-bottom: 918">
+              <img class="t-panel-slide vlight-vivi-layer-art" src="assets/vlight-case/vivi-views-characters.png?v=2" width="1092" height="448" loading="lazy" decoding="async" alt="Front, side, and back views of Vivi show the character's silhouette and colour details.">
+            </div>
+          </figure>
+          <div class="vlight-vivi-examples">
+            <img class="vlight-case-background" src="assets/vlight-case/vivi-examples-bg.png" width="1440" height="1237" loading="lazy" decoding="async" alt="">
+            <figure class="vlight-case-module vlight-case-module--layered" style="--slice-start: 0; --slice-end: 1334">
+              <img src="assets/vlight-case/vivi-emojis.png?v=3" width="2880" height="1334" loading="lazy" decoding="async" alt="Emojis">
+              <div class="vlight-case-layer vlight-case-layer--group" style="--layer-left: 680; --layer-top: 316; --layer-right: 2220; --layer-bottom: 1116">
+                <img class="t-panel-slide vlight-vivi-layer-art" src="assets/vlight-case/vivi-emoji-poses.png?v=2" width="1540" height="800" loading="lazy" decoding="async" alt="Eight Vivi emoji variations with different poses and expressions.">
+              </div>
+            </figure>
+            <figure class="vlight-case-module" style="--slice-start: 0; --slice-end: 1140">
+              <img class="t-panel-slide" src="assets/vlight-case/vivi-states.png?v=2" width="2880" height="1140" loading="lazy" decoding="async" alt="Vivi illustrations for error, empty project, welcome, and product video states.">
+            </figure>
+            <figure class="vlight-case-module vlight-case-module--layered" style="--slice-start: 0; --slice-end: 1168">
+              <div class="vlight-case-layer" style="--layer-left: 0; --layer-top: 130.928; --layer-right: 2880; --layer-bottom: 1168">
+                <div class="vlight-case-group vlight-vivi-cards">
+                  <img class="vlight-vivi-video" src="assets/vlight-case/vivi-video.png?v=2" width="2159" height="1038" fetchpriority="low" decoding="async" alt="Vivi appears in the empty state for the product video settings.">
+                  <img class="vlight-vivi-invite" src="assets/vlight-case/vivi-invite.png?v=2" width="966" height="825" fetchpriority="low" decoding="async" alt="Vivi appears in the Invite to get credits card.">
+                </div>
+              </div>
+            </figure>
+          </div>
+          <figure class="vlight-case-module" style="--slice-start: 0; --slice-end: 2148">
+            <div class="vlight-chapter-visual t-panel-slide">
+              <img src="assets/vlight-case/vivi-outfits.png?v=3" width="2880" height="2148" loading="lazy" decoding="async" alt="Handwritten caption and sample review cards showing Vivi as an avatar.">
+              <div class="vlight-case-layer vlight-case-layer--group" style="--layer-left: 120; --layer-top: 565; --layer-right: 1780; --layer-bottom: 1724">
+                <img class="vlight-vivi-layer-art vlight-vivi-outfit-package" src="assets/vlight-case/vivi-outfit-package.png" width="1660" height="1159" loading="lazy" decoding="async" alt="Illustration of toy packaging containing eight Vivi outfit concepts.">
+              </div>
+            </div>
+          </figure>
+        </section>
+        <section class="vlight-case-module vlight-case-module--layered vlight-reflection" aria-label="Project reflection" style="--slice-start: 0; --slice-end: 1774.5">
+          <img class="vlight-reflection-stars" src="assets/vlight-case/reflection-stars.svg" width="1333.52" height="421.776" loading="lazy" decoding="async" alt="">
+          <img class="vlight-reflection-star" src="assets/vlight-case/reflection-star.svg" width="95.625" height="95.625" loading="lazy" decoding="async" alt="">
+          <div class="vlight-case-layer vlight-case-layer--group" style="--layer-left: 328.5; --layer-top: 627; --layer-right: 2550; --layer-bottom: 1197">
+            <div class="t-panel-slide vlight-reflection-content">
+              <div class="vlight-reflection-logo">
+                <img src="assets/vlight-case/reflection-logo-mark.svg" width="32.6749" height="24.9367" loading="lazy" decoding="async" alt="">
+                <img src="assets/vlight-case/reflection-logo-wordmark.svg" width="103.436" height="31.3328" loading="lazy" decoding="async" alt="VLight">
+              </div>
+              <div class="vlight-reflection-learning">
+                <h2>What I learned<br>through the project.</h2>
+                <p>AI can generate powerful results, but capability and<br>
+                  output quality alone do not earn trust. Users need<br>
+                  to understand how results change, what they are<br>
+                  based on, and where uncertainty remains.</p>
+              </div>
+              <div class="vlight-reflection-next">
+                <h2>What I’d<br>build next.</h2>
+                <ol class="vlight-reflection-list">
+                  <li>
+                    <img src="assets/vlight-case/reflection-one.svg" width="33.3008" height="64.5" loading="lazy" decoding="async" alt="">
+                    <div>
+                      <h3>Feedback on AI Quality</h3>
+                      <p>Collect feedback on AI outputs to guide future improvements.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <img src="assets/vlight-case/reflection-two.svg" width="48.75" height="59.8467" loading="lazy" decoding="async" alt="">
+                    <div>
+                      <h3>Version History</h3>
+                      <p>Compare versions and trace each output back to its source.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <img src="assets/vlight-case/reflection-three.svg" width="48.7502" height="57.6836" loading="lazy" decoding="async" alt="">
+                    <div>
+                      <h3>Sources &amp; Uncertainty</h3>
+                      <p>Show what is AI-generated, or supported by sources.</p>
+                    </div>
+                  </li>
+                </ol>
+              </div>
+              <p class="vlight-reflection-end">- End of this project -</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="project-dialog" id="deen-dialog" aria-label="Deen App case study">
+    <nav class="project-dialog-nav" aria-label="Case study navigation">
+      <form method="dialog">
+        <button class="project-dialog-action project-dialog-close" type="submit" aria-label="Close case study" autofocus>
+          <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12m0-12L6 18"/></svg>
+        </button>
+      </form>
+      <div class="project-dialog-switcher">
+        <div class="project-dialog-preview-anchor">
+          <a class="project-dialog-action" href="https://www.figma.com/design/g7uPofgwzK9ELL6JiqzEVf/portfolio_website?node-id=3-15674" aria-label="Previous project: Vlight AI" aria-haspopup="dialog" data-project-dialog="vlight">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg>
+            <span class="project-dialog-tooltip" aria-hidden="true">Previous project</span>
+          </a>
+          <div class="project-dialog-preview project-art vlight-art" aria-hidden="true">
+            <img src="assets/vlight.png" alt="" decoding="async">
+          </div>
+        </div>
+        <div class="project-dialog-preview-anchor">
+          <a class="project-dialog-action" href="https://www.figma.com/design/g7uPofgwzK9ELL6JiqzEVf/portfolio_website?node-id=40000100-42427" aria-label="Next project: Deen CMS System" aria-haspopup="dialog" data-project-dialog="deen-cms">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+            <span class="project-dialog-tooltip" aria-hidden="true">Next project</span>
+          </a>
+          <img class="project-dialog-preview" src="assets/cms-cover-4x.png" width="200" height="200" alt="" decoding="async">
+        </div>
+      </div>
+    </nav>
+    <div class="project-dialog-scroll" role="region" aria-label="Deen App case study pages" tabindex="0">
+      <div class="project-case-study">
+        <section class="deen-case-cover" aria-labelledby="deen-cover-title">
+          <span class="deen-cover-number" aria-hidden="true">P2</span>
+          <div class="deen-cover-copy t-stagger">
+            <img class="deen-cover-logo t-stagger-line" src="assets/deen-case/cover/logo.svg" width="66" height="66" alt="">
+            <h2 class="deen-cover-title" id="deen-cover-title">
+              <span class="t-stagger-line t-stagger-line--2">Deen.</span>
+              <span class="t-stagger-line t-stagger-line--3">Lifestyle.</span>
+              <span class="t-stagger-line t-stagger-line--4">Live Events.</span>
+            </h2>
+            <ul class="deen-cover-tags t-stagger-line t-stagger-line--5" aria-label="Project categories" role="list">
+              <li>Cross-Cultural</li><li>Fin-Tech</li><li>Live</li><li>App</li>
+            </ul>
+            <dl class="deen-cover-details t-stagger-line t-stagger-line--6">
+              <div><dt>My Role</dt><dd>Lead Designer</dd></div>
+              <div><dt>Stage</dt><dd>0-I Introduction</dd></div>
+              <div><dt>Timeline</dt><dd>2021-2024</dd></div>
+            </dl>
+          </div>
+          <div class="deen-cover-visual" role="img" aria-label="Deen branding over a woman using her phone, surrounded by Takaful, Live Events, Ibadah and Insurance labels">
+            <div class="deen-cover-art" aria-hidden="true">
+              <img class="deen-cover-play" src="assets/deen-case/cover/play.svg" width="125" height="125" alt="">
+              <div class="deen-cover-badge deen-cover-takaful"><span>Takaful</span></div>
+              <img class="deen-cover-portrait" src="assets/deen-case/cover/portrait.png" width="1024" height="572" alt="">
+              <img class="deen-cover-wordmark" src="assets/deen-case/cover/wordmark.svg" width="462" height="152" alt="">
+              <div class="deen-cover-badge deen-cover-live"><span>Live Events</span></div>
+              <div class="deen-cover-badge deen-cover-ibadah"><span>Ibadah</span></div>
+              <div class="deen-cover-badge deen-cover-insurance"><span>Insurance</span></div>
+            </div>
+          </div>
+        </section>
+        <div class="deen-case-overview">
+          <img src="assets/deen-case/01-workshop-updated.png" width="2880" height="12801" loading="lazy" decoding="async" alt="Deen App overview, audience, stakeholder workshops, user research, the design opportunity, and design strategies">
+        </div>
+        <img src="assets/deen-case/02.png" width="2880" height="10248" loading="lazy" decoding="async" alt="Strategy 1: Fun, with prayer reminders, habit loops, and personalised content">
+        <img src="assets/deen-case/03.png" width="2880" height="12752" loading="lazy" decoding="async" alt="Strategy 2: Progressive, with livestream roles, moderated Q&amp;A, and chapter navigation">
+        <img src="assets/deen-case/04.png" width="2880" height="11928" loading="lazy" decoding="async" alt="Strategy 3: Contextual, covering cultural identity, visual design, and localisation">
+        <img src="assets/deen-case/05.png" width="2880" height="8066" loading="lazy" decoding="async" alt="Usability testing, design system components, reflection, and final Deen App screens">
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="project-dialog" id="deen-cms-dialog" aria-label="Deen CMS System case study">
+    <nav class="project-dialog-nav" aria-label="Case study navigation">
+      <form method="dialog">
+        <button class="project-dialog-action project-dialog-close" type="submit" aria-label="Close case study" autofocus>
+          <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12m0-12L6 18"/></svg>
+        </button>
+      </form>
+      <div class="project-dialog-switcher">
+        <div class="project-dialog-preview-anchor">
+          <a class="project-dialog-action" href="https://www.figma.com/design/g7uPofgwzK9ELL6JiqzEVf/portfolio_website?node-id=3-21492" aria-label="Previous project: Deen App" aria-haspopup="dialog" data-project-dialog="deen">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg>
+            <span class="project-dialog-tooltip" aria-hidden="true">Previous project</span>
+          </a>
+          <img class="project-dialog-preview" src="assets/deen-cover-4x.png" width="200" height="200" alt="" decoding="async">
+        </div>
+        <div class="project-dialog-preview-anchor">
+          <a class="project-dialog-action" href="#thunder-guitar-dialog" aria-label="Next project: Air Guitar" aria-haspopup="dialog" data-project-dialog="thunder-guitar">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+            <span class="project-dialog-tooltip" aria-hidden="true">Next project</span>
+          </a>
+          <div class="project-dialog-preview project-art air-guitar-art" aria-hidden="true">
+            <img class="air-guitar-background" src="assets/air-guitar-background.png" alt="" decoding="async">
+            <img class="air-guitar-phone" src="assets/air-guitar-phone.png" alt="" decoding="async">
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="project-dialog-scroll" role="region" aria-label="Deen CMS System case study pages" tabindex="0">
+      <div class="project-case-study">
+        <div class="deen-cms-cover" role="img" aria-label="Designing the operational platform for Deen, a multi-region content management system">
+          <span class="deen-cms-cover-piece deen-cms-cover-number" aria-hidden="true"></span>
+          <div class="t-stagger" aria-hidden="true">
+            <span class="deen-cms-cover-piece deen-cms-cover-eyebrow t-stagger-line"></span>
+            <span class="deen-cms-cover-piece deen-cms-cover-title t-stagger-line t-stagger-line--2"></span>
+            <span class="deen-cms-cover-piece deen-cms-cover-tags t-stagger-line t-stagger-line--3"></span>
+            <span class="deen-cms-cover-piece deen-cms-cover-facts t-stagger-line t-stagger-line--4"></span>
+          </div>
+          <span class="deen-cms-cover-piece deen-cms-cover-visual" aria-hidden="true"></span>
+        </div>
+        <img src="assets/deen-cms-case/02.png" width="3840" height="10296" loading="lazy" decoding="async" alt="Deen CMS architecture, localisation workflow, its connection to the consumer app, and content governance">
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="project-dialog" id="papers-dialog" aria-label="Published Research Papers case study">
+    <nav class="project-dialog-nav" aria-label="Case study navigation">
+      <form method="dialog">
+        <button class="project-dialog-action project-dialog-close" type="submit" aria-label="Close case study" autofocus>
+          <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12m0-12L6 18"/></svg>
+        </button>
+      </form>
+      <div class="project-dialog-switcher">
+        <div class="project-dialog-preview-anchor">
+          <a class="project-dialog-action" href="#creative-coding-dialog" aria-label="Previous project: Creative Coding Projects" aria-haspopup="dialog" data-project-dialog="creative-coding">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg>
+            <span class="project-dialog-tooltip" aria-hidden="true">Previous project</span>
+          </a>
+          <div class="project-dialog-preview creative-coding-cover" aria-hidden="true">
+            <img src="assets/creative-coding/neon-soundwave-thumb.png" width="1280" height="1124" alt="" decoding="async">
+            <img src="assets/creative-coding/space-invaders-thumb.png" width="1154" height="1030" alt="" decoding="async">
+            <span></span><span></span>
+          </div>
+        </div>
+        <div class="project-dialog-preview-anchor">
+          <a class="project-dialog-action" href="https://www.figma.com/design/g7uPofgwzK9ELL6JiqzEVf/portfolio_website?node-id=3-15674" aria-label="Next project: Vlight AI" aria-haspopup="dialog" data-project-dialog="vlight">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+            <span class="project-dialog-tooltip" aria-hidden="true">Next project</span>
+          </a>
+          <div class="project-dialog-preview project-art vlight-art" aria-hidden="true">
+            <img src="assets/vlight.png" alt="" decoding="async">
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="project-dialog-scroll" role="region" aria-label="Published research papers" tabindex="0">
+      <div class="project-case-study">
+        <section class="research-case" aria-labelledby="research-case-title">
+          <span class="research-case-number" aria-hidden="true">P4</span>
+          <div class="research-case-intro t-stagger">
+            <p class="research-case-eyebrow t-stagger-line">Academic Achievement</p>
+            <h2 class="t-stagger-line t-stagger-line--2" id="research-case-title">My Published Research Papers</h2>
+            <ul class="research-case-tags t-stagger-line t-stagger-line--3" aria-label="Disciplines" role="list">
+              <li>Design Research</li>
+              <li>SCI Paper</li>
+              <li>Science Research</li>
+              <li>Publication</li>
+            </ul>
+          </div>
+          <a class="research-paper research-paper-interaction" href="https://openaccess.cms-conferences.org/publications/book/978-1-964867-46-5/article/978-1-964867-46-5_12" target="_blank" rel="noopener">
+            <span class="research-paper-label">
+              <span>Interaction Design Discipline</span>
+              <img class="research-paper-arrow" src="assets/research-case/interaction-arrow.svg" alt="">
+              <img class="research-paper-fold" src="assets/research-case/interaction-fold.svg" alt="">
+            </span>
+            <span class="research-paper-art">
+              <img src="assets/research-case/interaction.png" width="779" height="1024" alt="Comparative Self-Perception Empathy Study in the Design Process" decoding="async">
+              <span class="research-paper-highlight" aria-hidden="true"></span>
+            </span>
+          </a>
+          <a class="research-paper research-paper-biochemistry" href="https://link.springer.com/article/10.1186/s12906-016-1039-7" target="_blank" rel="noopener">
+            <span class="research-paper-label">
+              <span>Bio-chemistry Discipline</span>
+              <img class="research-paper-arrow" src="assets/research-case/biochemistry-arrow.svg" alt="">
+              <img class="research-paper-fold" src="assets/research-case/biochemistry-fold.svg" alt="">
+            </span>
+            <span class="research-paper-art">
+              <img src="assets/research-case/biochemistry.png" width="770" height="1024" alt="Ultra-performance liquid chromatography study of Kansui Radix" decoding="async">
+            </span>
+          </a>
+          <img class="research-case-fade" src="assets/research-case/page-fade.png" alt="" aria-hidden="true">
+        </section>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="project-dialog" id="thunder-guitar-dialog" aria-label="Air Guitar case study">
+    <nav class="project-dialog-nav" aria-label="Case study navigation">
+      <form method="dialog">
+        <button class="project-dialog-action project-dialog-close" type="submit" aria-label="Close case study" autofocus>
+          <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12m0-12L6 18"/></svg>
+        </button>
+      </form>
+      <div class="project-dialog-switcher">
+        <div class="project-dialog-preview-anchor">
+          <a class="project-dialog-action" href="https://www.figma.com/design/g7uPofgwzK9ELL6JiqzEVf/portfolio_website?node-id=40000100-42427" aria-label="Previous project: Deen CMS System" aria-haspopup="dialog" data-project-dialog="deen-cms">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg>
+            <span class="project-dialog-tooltip" aria-hidden="true">Previous project</span>
+          </a>
+          <img class="project-dialog-preview" src="assets/cms-cover-4x.png" width="200" height="200" alt="" decoding="async">
+        </div>
+        <div class="project-dialog-preview-anchor">
+          <a class="project-dialog-action" href="#creative-coding-dialog" aria-label="Next project: Creative Coding Projects" aria-haspopup="dialog" data-project-dialog="creative-coding">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+            <span class="project-dialog-tooltip" aria-hidden="true">Next project</span>
+          </a>
+          <div class="project-dialog-preview creative-coding-cover" aria-hidden="true">
+            <img src="assets/creative-coding/neon-soundwave-thumb.png" width="1280" height="1124" alt="" decoding="async">
+            <img src="assets/creative-coding/space-invaders-thumb.png" width="1154" height="1030" alt="" decoding="async">
+            <span></span><span></span>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="project-dialog-scroll" role="region" aria-label="Air Guitar case study pages" tabindex="0">
+      <div class="project-case-study thunder-guitar-case">
+        <img src="assets/thunder-guitar-case/01-cover.webp?v=3" width="1920" height="1080" loading="lazy" decoding="async" alt="Air Guitar is a smart wearable instrument that lets people without guitar experience play and sing along. My role covered product design, sound design with creative coding, and Arduino implementation. My teammates were Allen Xie, Terry Pan, and Hayley Chen.">
+        <img src="assets/thunder-guitar-case/02-vision.webp" width="2560" height="1440" loading="lazy" decoding="async" alt="Our Vision and Goal. The team wanted to bring guitar-like playing gestures off the screen so anyone could play along as they sing.">
+        <img src="assets/thunder-guitar-case/03-approach.webp" width="2560" height="1440" loading="lazy" decoding="async" alt="Our Approach. A glove and phone connect wirelessly. The right hand strums, the left hand frets, and the sound is tuned to resemble guitar strings.">
+        <img src="assets/thunder-guitar-case/04-interactivity.webp" width="2560" height="1440" loading="lazy" decoding="async" alt="Interactivity. Left-hand button combinations select chords with LED feedback. Flicking the right hand triggers sound, hand spacing shifts the octave, and a capo-style control adjusts pitch.">
+        <img src="assets/thunder-guitar-case/05-prototyping.webp" width="2560" height="1440" loading="lazy" decoding="async" alt="The Challenges of Prototyping. Max/MSP/Jitter 8 triggers individual string sounds in strum order. Wireless communication and smaller components keep the prototype wearable.">
+        <img src="assets/thunder-guitar-case/06-electronic-modules.webp" width="2560" height="1440" loading="lazy" decoding="async" alt="Electronic Modules. A diagram shows the phone and wearable modules communicating wirelessly via WebSocket, alongside photos of the connection test.">
+        <div class="thunder-guitar-assembly">
+          <h2 class="thunder-guitar-assembly-title">
+            Assembling &amp; Video Demo
+            <span lang="zh-Hans">原型组装和演示视频</span>
+          </h2>
+          <img src="assets/thunder-guitar-case/07-assembly.webp" width="2560" height="1440" loading="lazy" decoding="async" alt="The sequence shows how to put on the base glove, attach the modules, power on, and connect to the app to play.">
+          <button class="project-video-play thunder-guitar-play" type="button" aria-label="Play Air Guitar demo" aria-haspopup="dialog" aria-controls="project-video-dialog"
+            data-video-src="assets/thunder-guitar-case/thunder-guitar-demo.mp4?v=2" data-video-title="Air Guitar demo">
+            <span class="project-dialog-action" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M8.5 5.5 19 12 8.5 18.5Z"/></svg>
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="project-dialog" id="creative-coding-dialog" aria-labelledby="creative-coding-heading">
+    <nav class="project-dialog-nav" aria-label="Case study navigation">
+      <form method="dialog">
+        <button class="project-dialog-action project-dialog-close" type="submit" aria-label="Close case study" autofocus>
+          <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12m0-12L6 18"/></svg>
+        </button>
+      </form>
+      <div class="project-dialog-switcher">
+        <div class="project-dialog-preview-anchor">
+          <a class="project-dialog-action" href="#thunder-guitar-dialog" aria-label="Previous project: Air Guitar" aria-haspopup="dialog" data-project-dialog="thunder-guitar">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg>
+            <span class="project-dialog-tooltip" aria-hidden="true">Previous project</span>
+          </a>
+          <div class="project-dialog-preview project-art air-guitar-art" aria-hidden="true">
+            <img class="air-guitar-background" src="assets/air-guitar-background.png" alt="" decoding="async">
+            <img class="air-guitar-phone" src="assets/air-guitar-phone.png" alt="" decoding="async">
+          </div>
+        </div>
+        <div class="project-dialog-preview-anchor">
+          <a class="project-dialog-action" href="https://www.figma.com/design/g7uPofgwzK9ELL6JiqzEVf/portfolio_website?node-id=40000107-42429" aria-label="Next project: Published Research Papers" aria-haspopup="dialog" data-project-dialog="papers">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+            <span class="project-dialog-tooltip" aria-hidden="true">Next project</span>
+          </a>
+          <div class="project-dialog-preview project-art papers-art" aria-hidden="true">
+            <div class="paper-back"></div>
+            <div class="paper-front">
+              <img src="assets/papers.png" alt="" decoding="async">
+              <i></i><i></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="project-dialog-scroll" role="region" aria-labelledby="creative-coding-heading" tabindex="0">
+      <section class="project-case-study creative-coding-case" aria-labelledby="creative-coding-heading">
+        <h2 id="creative-coding-heading">Creative Coding Projects</h2>
+        <div class="creative-coding-grid">
+          <article class="creative-coding-experiment" aria-labelledby="neon-soundwave-heading">
+            <div class="creative-coding-card">
+              <div class="creative-coding-media">
+                <img src="assets/creative-coding/neon-soundwave-collection-cover.jpg" width="1440" height="810" alt="" loading="lazy" decoding="async">
+              </div>
+              <h3 id="neon-soundwave-heading">
+                <button class="creative-coding-card-button" id="neon-soundwave-case-open" type="button" aria-haspopup="dialog" aria-controls="neon-soundwave-case-dialog">Neon Soundwave</button>
+              </h3>
+              <p>An audiovisual experiment in Max7 that turns sound into electronic visual patterns.</p>
+            </div>
+          </article>
+          <article class="creative-coding-experiment" aria-labelledby="space-invaders-heading">
+            <div class="creative-coding-card">
+              <div class="creative-coding-media">
+                <img src="assets/creative-coding/space-invaders-poster.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
+                <span class="project-dialog-action creative-coding-play-indicator" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M8.5 5.5 19 12 8.5 18.5Z"/></svg>
+                </span>
+              </div>
+              <h3 id="space-invaders-heading">
+                <button class="creative-coding-card-button" type="button" aria-label="Play Space Invaders" aria-haspopup="dialog" aria-controls="project-video-dialog"
+                  data-video-src="assets/creative-coding/space-invaders.mp4" data-video-title="Space Invaders" data-video-muted data-video-volume="0.2">
+                  Space Invaders
+                </button>
+              </h3>
+              <p>A recreation of a classic computer game with Max7.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <dialog class="project-dialog" id="neon-soundwave-case-dialog" aria-label="Neon Soundwave case study">
+      <nav class="project-dialog-nav" aria-label="Case study navigation">
+        <form method="dialog">
+          <button class="project-dialog-action project-dialog-close" type="submit" aria-label="Back to Creative Coding Projects" autofocus>
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12m0-12L6 18"/></svg>
+          </button>
+        </form>
+      </nav>
+      <div class="project-dialog-scroll" role="region" aria-label="Neon Soundwave case study pages" tabindex="0">
+        <div class="project-case-study">
+          <img src="assets/creative-coding/neon-soundwave-case/01-overview.webp?v=2" width="2400" height="1434" loading="lazy" decoding="async" alt="Overview. Inspired by Ryoji Ikeda and Hong Kong’s neon signs, Neon Soundwave maps sound spectra to animated patterns.">
+          <img src="assets/creative-coding/neon-soundwave-case/02-inspiration.webp" width="2400" height="1434" loading="lazy" decoding="async" alt="Inspiration and ideation. Neon light boxes and sound waves inform the visual design. In Max, a MIDI sequencer layers breath, heartbeat, beeps, and drones to evoke an imaginary machine.">
+          <img src="assets/creative-coding/neon-soundwave-case/03-visualization.webp" width="2400" height="1434" loading="lazy" decoding="async" alt="Visualization. The sound envelopes of breath, heartbeat, and electronic beeps are shown alongside their distinct visual patterns.">
+          <figure class="neon-soundwave-video-page">
+            <figcaption>Demo Video</figcaption>
+            <div class="creative-coding-media">
+              <img src="assets/creative-coding/neon-soundwave-collection-cover.jpg" width="1440" height="810" loading="lazy" decoding="async" alt="">
+              <button class="project-video-play" type="button" aria-label="Play Neon Soundwave demo" aria-haspopup="dialog" aria-controls="project-video-dialog"
+                data-video-src="assets/creative-coding/neon-soundwave.mp4" data-video-title="Neon Soundwave" data-video-muted data-video-volume="0.5">
+                <span class="project-dialog-action" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M8.5 5.5 19 12 8.5 18.5Z"/></svg>
+                </span>
+              </button>
+            </div>
+          </figure>
+          <img src="assets/creative-coding/neon-soundwave-case/04-pattern-application.webp" width="2400" height="1434" loading="lazy" decoding="async" alt="Pattern application. Notebook mockups show how the sound-generated patterns could be used in print.">
+        </div>
+      </div>
+    </dialog>
+  </dialog>
+
+  <dialog class="project-video-dialog" id="project-video-dialog" aria-label="Project video">
+    <form method="dialog">
+      <button class="project-dialog-action" type="submit" aria-label="Close video" autofocus>
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12m0-12L6 18"/></svg>
+      </button>
+    </form>
+    <video width="960" height="540" controls playsinline preload="none"></video>
+  </dialog>
+
+</body>
+</html>
