@@ -1,75 +1,75 @@
-<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="100" height="67.5306" viewBox="0 0 100 67.5306" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="36" height="24.311" viewBox="0 0 36 24.311" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g id="Frame 2117131596">
 <g id="Ellipse 9" filter="url(#filter0_if_0_4)">
-<circle cx="49.2574" cy="33.7653" r="28.5954" fill="#D0F2FF"/>
-<circle cx="49.2574" cy="33.7653" r="28.5954" fill="url(#paint0_linear_0_4)"/>
-<circle cx="49.2574" cy="33.7653" r="28.5954" fill="url(#paint1_radial_0_4)" fill-opacity="0.26"/>
-<circle cx="49.2574" cy="33.7653" r="28.5954" fill="url(#paint2_radial_0_4)" fill-opacity="0.5"/>
-<circle cx="49.2574" cy="33.7653" r="28.5954" fill="url(#paint3_radial_0_4)"/>
-<circle cx="49.2574" cy="33.7653" r="28.5954" fill="url(#paint4_radial_0_4)" fill-opacity="0.6"/>
-<circle cx="49.2574" cy="33.7653" r="28.5954" fill="url(#paint5_radial_0_4)" fill-opacity="0.55"/>
-<circle cx="49.2574" cy="33.7653" r="28.5954" fill="url(#paint6_radial_0_4)" fill-opacity="0.35"/>
-<circle cx="49.2574" cy="33.7653" r="28.5954" fill="url(#paint7_radial_0_4)" fill-opacity="0.4"/>
-<circle cx="49.2574" cy="33.7653" r="28.5954" fill="url(#paint8_radial_0_4)" fill-opacity="0.5"/>
+<circle cx="17.7328" cy="12.1555" r="10.2943" fill="#D0F2FF"/>
+<circle cx="17.7328" cy="12.1555" r="10.2943" fill="url(#paint0_linear_0_4)"/>
+<circle cx="17.7328" cy="12.1555" r="10.2943" fill="url(#paint1_radial_0_4)" fill-opacity="0.26"/>
+<circle cx="17.7328" cy="12.1555" r="10.2943" fill="url(#paint2_radial_0_4)" fill-opacity="0.5"/>
+<circle cx="17.7328" cy="12.1555" r="10.2943" fill="url(#paint3_radial_0_4)"/>
+<circle cx="17.7328" cy="12.1555" r="10.2943" fill="url(#paint4_radial_0_4)" fill-opacity="0.6"/>
+<circle cx="17.7328" cy="12.1555" r="10.2943" fill="url(#paint5_radial_0_4)" fill-opacity="0.55"/>
+<circle cx="17.7328" cy="12.1555" r="10.2943" fill="url(#paint6_radial_0_4)" fill-opacity="0.35"/>
+<circle cx="17.7328" cy="12.1555" r="10.2943" fill="url(#paint7_radial_0_4)" fill-opacity="0.4"/>
+<circle cx="17.7328" cy="12.1555" r="10.2943" fill="url(#paint8_radial_0_4)" fill-opacity="0.5"/>
 </g>
 <g id="Subtract" filter="url(#filter1_f_0_4)">
-<path d="M71.5832 16.5643C85.8248 13.154 96.0705 12.922 97.5156 16.6347C99.7571 22.3986 79.9429 35.4864 53.2588 45.8664C26.5751 56.2462 3.12599 59.9883 0.883044 54.225C-0.59812 50.4174 7.54711 43.4148 20.939 36.1069C21.0351 37.0167 21.1751 37.9304 21.363 38.8452C21.4912 39.469 21.6305 40.0341 21.778 40.5445C14.7806 44.5992 10.7613 48.0702 11.4767 49.911C12.838 53.4106 30.8015 49.6897 51.5995 41.5994C72.3977 33.509 88.1546 24.113 86.7933 20.6133C86.1078 18.8521 81.2169 18.9204 73.8758 20.4539C73.8993 20.4352 73.9236 20.4172 73.9471 20.3984C73.2584 19.0477 72.4659 17.7672 71.5832 16.5643Z" fill="url(#paint9_radial_0_4)" fill-opacity="0.66"/>
+<path d="M25.7697 5.96327C30.897 4.73543 34.5861 4.65135 35.1063 5.98801C35.9135 8.06298 28.7799 12.7747 19.1736 16.5115C9.56738 20.2482 1.1253 21.5952 0.318155 19.5202C-0.214473 18.1493 2.71763 15.6278 7.53879 12.997C7.57338 13.3248 7.62296 13.6541 7.69067 13.9837C7.737 14.2092 7.78748 14.4136 7.84079 14.5979C5.32206 16.0576 3.8739 17.3055 4.13165 17.968C4.62252 19.2275 11.09 17.8875 18.5768 14.9752C26.0637 12.0628 31.7359 8.68014 31.2462 7.42017C30.9992 6.7862 29.238 6.81084 26.5946 7.36299C26.6032 7.35613 26.6129 7.35039 26.6215 7.3435C26.3736 6.85723 26.0875 6.39632 25.7697 5.96327Z" fill="url(#paint9_radial_0_4)" fill-opacity="0.66"/>
 </g>
 </g>
 <defs>
-<filter id="filter0_if_0_4" x="20.1563" y="4.66428" width="58.202" height="59.0557" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter0_if_0_4" x="7.25639" y="1.67911" width="20.9527" height="21.26" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dy="1.35363"/>
-<feGaussianBlur stdDeviation="9.13698"/>
+<feOffset dy="0.487305"/>
+<feGaussianBlur stdDeviation="3.28931"/>
 <feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
 <feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"/>
 <feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_4"/>
-<feGaussianBlur stdDeviation="0.25" result="effect2_foregroundBlur_0_4"/>
+<feGaussianBlur stdDeviation="0.09" result="effect2_foregroundBlur_0_4"/>
 </filter>
-<filter id="filter1_f_0_4" x="0.0170035" y="13.2351" width="98.3645" height="44.3897" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter1_f_0_4" x="0.00641534" y="4.76441" width="35.4115" height="15.98" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
-<feGaussianBlur stdDeviation="0.346502" result="effect1_foregroundBlur_0_4"/>
+<feGaussianBlur stdDeviation="0.124741" result="effect1_foregroundBlur_0_4"/>
 </filter>
-<linearGradient id="paint0_linear_0_4" x1="43.5023" y1="5.75507" x2="54.8467" y2="61.8096" gradientUnits="userSpaceOnUse">
+<linearGradient id="paint0_linear_0_4" x1="15.6609" y1="2.07179" x2="19.7449" y2="22.2514" gradientUnits="userSpaceOnUse">
 <stop stop-color="white"/>
 <stop offset="1" stop-color="#AFB0FF" stop-opacity="0"/>
 </linearGradient>
-<radialGradient id="paint1_radial_0_4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(66.724 17.0485) rotate(119.057) scale(31.6767 32.0817)">
+<radialGradient id="paint1_radial_0_4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(24.0207 6.13742) rotate(119.057) scale(11.4036 11.5494)">
 <stop stop-color="#4EFFF6"/>
 <stop offset="1" stop-color="#5AFF4E" stop-opacity="0"/>
 </radialGradient>
-<radialGradient id="paint2_radial_0_4" cx="0" cy="0" r="1" gradientTransform="matrix(-19.454 24.6835 -28.1899 0.78652 52.8276 4.91761)" gradientUnits="userSpaceOnUse">
+<radialGradient id="paint2_radial_0_4" cx="0" cy="0" r="1" gradientTransform="matrix(-7.00344 8.88606 -10.1484 0.283147 19.018 1.77031)" gradientUnits="userSpaceOnUse">
 <stop stop-color="#4EE7FF"/>
 <stop offset="1" stop-color="#4EFFFF" stop-opacity="0"/>
 </radialGradient>
-<radialGradient id="paint3_radial_0_4" cx="0" cy="0" r="1" gradientTransform="matrix(26.616 6.79579 -39.0124 28.7876 13.7278 23.1006)" gradientUnits="userSpaceOnUse">
+<radialGradient id="paint3_radial_0_4" cx="0" cy="0" r="1" gradientTransform="matrix(9.58176 2.44648 -14.0444 10.3635 4.9421 8.31618)" gradientUnits="userSpaceOnUse">
 <stop stop-color="#FEEFD1"/>
 <stop offset="1" stop-color="#FEEFD1" stop-opacity="0"/>
 </radialGradient>
-<radialGradient id="paint4_radial_0_4" cx="0" cy="0" r="1" gradientTransform="matrix(34.717 -5.06021 -12.5198 21.2988 26.3396 42.447)" gradientUnits="userSpaceOnUse">
+<radialGradient id="paint4_radial_0_4" cx="0" cy="0" r="1" gradientTransform="matrix(12.4981 -1.82167 -4.50711 7.66758 9.48237 15.2809)" gradientUnits="userSpaceOnUse">
 <stop stop-color="#B9F2FF"/>
 <stop offset="1" stop-color="#B9F2FF" stop-opacity="0"/>
 </radialGradient>
-<radialGradient id="paint5_radial_0_4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(18.7039 10.8502) rotate(-16.8149) scale(33.5766 18.8544)">
+<radialGradient id="paint5_radial_0_4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(6.73351 3.90604) rotate(-16.8149) scale(12.0876 6.78757)">
 <stop stop-color="white"/>
 <stop offset="1" stop-color="white" stop-opacity="0"/>
 </radialGradient>
-<radialGradient id="paint6_radial_0_4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(32.7106 29.7373) rotate(17.6488) scale(32.1953 39.3163)">
+<radialGradient id="paint6_radial_0_4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(11.7759 10.7054) rotate(17.6488) scale(11.5903 14.1539)">
 <stop stop-color="#D9FCFF"/>
 <stop offset="1" stop-color="#CFF4FF" stop-opacity="0"/>
 </radialGradient>
-<radialGradient id="paint7_radial_0_4" cx="0" cy="0" r="1" gradientTransform="matrix(12.0137 4.29053 -5.89449 3.537 68.8327 12.3427)" gradientUnits="userSpaceOnUse">
+<radialGradient id="paint7_radial_0_4" cx="0" cy="0" r="1" gradientTransform="matrix(4.32493 1.54459 -2.12202 1.27332 24.7799 4.44335)" gradientUnits="userSpaceOnUse">
 <stop stop-color="white"/>
 <stop offset="1" stop-color="white" stop-opacity="0"/>
 </radialGradient>
-<radialGradient id="paint8_radial_0_4" cx="0" cy="0" r="1" gradientTransform="matrix(26.7889 1.18287 -6.47745 8.25041 17.1718 19.6855)" gradientUnits="userSpaceOnUse">
+<radialGradient id="paint8_radial_0_4" cx="0" cy="0" r="1" gradientTransform="matrix(9.64401 0.425832 -2.33188 2.97015 6.18195 7.08676)" gradientUnits="userSpaceOnUse">
 <stop stop-color="#B9F2FF"/>
 <stop offset="1" stop-color="#B9F2FF" stop-opacity="0"/>
 </radialGradient>
-<radialGradient id="paint9_radial_0_4" cx="0" cy="0" r="1" gradientTransform="matrix(-58.2797 25.2671 -9.85353 -22.7282 52.1541 32.4758)" gradientUnits="userSpaceOnUse">
+<radialGradient id="paint9_radial_0_4" cx="0" cy="0" r="1" gradientTransform="matrix(-20.9809 9.09597 -3.5472 -8.18174 18.776 11.6911)" gradientUnits="userSpaceOnUse">
 <stop stop-color="white"/>
 <stop offset="1" stop-color="white" stop-opacity="0.6"/>
 </radialGradient>

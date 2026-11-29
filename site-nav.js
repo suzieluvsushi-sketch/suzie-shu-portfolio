@@ -1,14 +1,14 @@
 (() => {
   const header = document.querySelector(".site-header");
-  const links = header.querySelectorAll("nav a");
-  const oppositeIndex = Math.floor(Math.random() * links.length);
+  const items = header.querySelectorAll("nav a, .resume-trigger");
+  const oppositeIndex = Math.floor(Math.random() * items.length);
   const direction = Math.random() < .5 ? -1 : 1;
 
-  links.forEach((link, index) => {
+  items.forEach((item, index) => {
     // Pick both directions once per page so each label feels consistent.
     const sign = index === oppositeIndex ? -direction : direction;
     const angle = sign * (1 + Math.random());
-    link.style.setProperty("--nav-hover-angle", `${angle.toFixed(2)}deg`);
+    item.style.setProperty("--nav-hover-angle", `${angle.toFixed(2)}deg`);
   });
 
   const resumeItem = header.querySelector(".resume-nav-item");

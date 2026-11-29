@@ -6,9 +6,9 @@
   <meta name="description" content="Suzie Shu’s design portfolio and selected work in UX, UI, AI-native design, and design engineering.">
   <title>Suzie Shu — Design Portfolio</title>
   <link rel="icon" href="assets/portrait-logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=170">
-  <script src="page-loader.js" defer></script>
-  <script src="site-nav.js?v=2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=172">
+  <script src="page-loader.js?v=2" defer></script>
+  <script src="site-nav.js?v=3" defer></script>
   <script src="project-carousel.js?v=16" defer></script>
   <script src="project-hover.js?v=2" defer></script>
   <script src="project-dialog.js?v=29" defer></script>
@@ -20,12 +20,9 @@
 </head>
 <body id="top">
   <dialog class="site-loader" aria-label="Loading portfolio">
-    <div class="site-loader-content">
-      <img class="site-loader-planet" src="assets/loading-planet.svg" width="100" height="68" alt="">
-      <div class="site-loader-progress" role="progressbar" aria-label="Page loading progress" aria-valuenow="0">
-        <p class="site-loader-title">*Design Portfolio*</p>
-        <p class="site-loader-percentage">0%</p>
-      </div>
+    <div class="site-loader-progress" role="progressbar" aria-label="Page loading progress" aria-valuenow="0">
+      <img class="site-loader-planet" src="assets/loading-planet.svg?v=2" width="36" height="24" alt="">
+      <p class="site-loader-title">*Design Portfolio_suzie*</p>
     </div>
   </dialog>
   <header class="site-header">
@@ -36,7 +33,7 @@
         <a href="#work"><span class="nav-label">My Work</span></a>
         <a href="#contact"><span class="nav-label">Contact</span></a>
         <div class="resume-nav-item">
-          <a href="https://www.figma.com/design/H9X4eEyrr4QuiglTPCLPsl/cv?node-id=49-12" aria-describedby="resume-tooltip"><span class="nav-label">Resume</span></a>
+          <button class="resume-trigger" type="button" aria-describedby="resume-tooltip"><span class="nav-label">Resume</span></button>
           <span class="resume-tooltip" id="resume-tooltip" role="tooltip">This page is still in the works. I’d be happy to email you my resume on request.</span>
         </div>
       </nav>
@@ -84,8 +81,10 @@
       </figure>
       <div class="intro-copy">
         <div class="intro-description" data-scroll-reveal>
-          <img class="about-script" src="assets/about-script.svg" alt="">
-          <h1 id="intro-title"><span>Hi :) ,</span> <span>I’m S<span class="intro-pixel">u</span>zie!</span></h1>
+          <h1 id="intro-title">
+            <img class="about-script" src="assets/about-script.svg" alt="">
+            <span>Hi :) ,</span> <span>I’m S<span class="intro-pixel">u</span>zie!</span>
+          </h1>
           <p><em>A logical perfectionist</em> dedicated to simplifying complexity.        <em>A passionate designer</em> with deep empathy and a proactive spirit.</p>
         </div>
         <div class="skill-play-controls">
@@ -203,7 +202,7 @@
               </div>
               <div class="project-summary">
                 <h3 id="thunder-guitar-title">Air Guitar</h3>
-                <p>Wearable instrument for guitar beginners.</p>
+                <p>A wearable instrument for new guitarists.</p>
               </div>
               <ul class="project-tags" aria-label="Air Guitar disciplines">
                 <li>Physical Computing</li><li>Sound Design</li><li>Max/msp/jitter</li><li>Creative coding</li>
@@ -262,9 +261,8 @@
     <div class="contact-inner">
       <div class="contact-copy">
         <div class="contact-heading" data-scroll-reveal>
-          <h2 id="contact-title">Thank y<span>o</span>u<br>&amp; C<span>o</span>ntact</h2>
+          <h2 id="contact-title">Thank y<span>o</span>u<br>&amp; C<span>o</span>ntact<img src="assets/footer-logo.svg" alt=""></h2>
           <p>Feel free to contact me anytime.</p>
-          <img src="assets/footer-logo.svg" alt="">
         </div>
         <address class="contact-methods" data-scroll-reveal>
           <div class="contact-method">
