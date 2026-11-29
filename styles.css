@@ -959,6 +959,56 @@ html:has(.project-dialog[open]) { overflow: hidden; }
 .project-dialog-scroll:focus-visible { outline: 2px solid #fff; outline-offset: -2px; }
 .project-case-study { width: min(100%, 1180px); margin-inline: auto; }
 .project-case-study img { width: 100%; height: auto; }
+.project-dialog[data-case-loading] > .project-dialog-scroll { visibility: hidden; overflow: hidden; }
+.project-media-section { position: relative; }
+.project-case-page > img { display: block; }
+
+.project-loading {
+  color: #fff;
+  font: 500 .875rem / 1.4 var(--body-type);
+  text-align: center;
+}
+
+.project-loading[hidden] { display: none; }
+.project-loading-initial { grid-area: 1 / 1; display: grid; place-items: center; }
+.project-loading-content { display: grid; justify-items: center; gap: 10px; }
+.project-loading-ring {
+  width: 32px;
+  aspect-ratio: 1;
+  border: 2px solid rgb(255 255 255 / 24%);
+  border-top-color: #fff;
+  border-radius: 50%;
+}
+
+.project-loading-section {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: grid;
+  justify-items: center;
+  align-items: center;
+  align-items: safe center;
+  padding: 12px;
+  background: #202123;
+}
+
+.project-loading-section .project-loading-content { position: sticky; top: 100px; bottom: 16px; }
+.project-loading-section .project-loading-ring { width: 24px; }
+.project-loading[data-error] .project-loading-ring { display: none; }
+.project-loading button {
+  padding: 6px 14px;
+  border: 1px solid rgb(255 255 255 / 60%);
+  border-radius: 999px;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .project-loading-ring { animation: project-loading-spin 800ms linear infinite; }
+  @keyframes project-loading-spin { to { transform: rotate(1turn); } }
+}
 
 .creative-coding-case {
   padding: clamp(16px, 3.4vw, 44px) clamp(12px, 3vw, 52px);
@@ -1063,9 +1113,9 @@ html:has(.project-dialog[open]) { overflow: hidden; }
 
 .neon-soundwave-video-page > .creative-coding-media { width: 80%; }
 
-.thunder-guitar-case > img,
+.thunder-guitar-case > .project-case-page > img,
 .thunder-guitar-assembly > img { display: block; background: #fff; }
-.thunder-guitar-case > img:first-child { background: #000; }
+.thunder-guitar-case > .project-case-page:first-child > img { background: #000; }
 
 .thunder-guitar-assembly {
   position: relative;
@@ -1102,16 +1152,20 @@ html:has(.project-dialog[open]) { overflow: hidden; }
   background: transparent;
 }
 
-.project-video-dialog[open] { display: grid; gap: 8px; }
+.project-video-dialog[open] { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
 .project-video-dialog::backdrop { background: rgb(0 0 0 / 78%); }
 .project-video-dialog > form { justify-self: end; }
 .project-video-dialog > video {
+  grid-area: 2 / 1;
   display: block;
   width: min(900px, calc(100vw - 32px), calc((100dvh - 84px) * 16 / 9));
   height: auto;
   border-radius: 12px;
   background: #000;
 }
+
+.project-loading-video { grid-area: 2 / 1; align-self: center; justify-self: center; pointer-events: none; }
+.project-loading-video button { pointer-events: auto; }
 
 .deen-case-cover, .vlight-case-cover {
   -webkit-text-size-adjust: none;
@@ -1317,7 +1371,7 @@ html:has(.project-dialog[open]) { overflow: hidden; }
   left: var(--crop-left);
   width: calc(43cqw - var(--crop-left));
   height: var(--crop-height);
-  background: url("assets/deen-cms-case/01.png") no-repeat;
+  background: var(--case-cover-image, none) no-repeat;
   background-size: 100cqw auto;
   background-position: calc(-1 * var(--crop-left)) calc(-1 * var(--crop-top));
 }
@@ -1335,8 +1389,8 @@ html:has(.project-dialog[open]) { overflow: hidden; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  #deen-dialog[open] .deen-cover-art,
-  #deen-cms-dialog[open] .deen-cms-cover-visual {
+  #deen-dialog[data-case-ready] .deen-cover-art,
+  #deen-cms-dialog[data-case-ready] .deen-cms-cover-visual {
     animation: deen-cover-art-enter 500ms var(--stagger-ease) 80ms both;
   }
 
@@ -1382,7 +1436,7 @@ html:has(.project-dialog[open]) { overflow: hidden; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  #vlight-dialog[open] .vlight-cover-laptop { animation: vlight-laptop-enter 360ms ease-out; }
+  #vlight-dialog[data-case-ready] .vlight-cover-laptop { animation: vlight-laptop-enter 360ms ease-out; }
 
   @keyframes vlight-laptop-enter {
     from { opacity: .35; }
@@ -2295,11 +2349,11 @@ html:has(.project-dialog[open]) { overflow: hidden; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  #papers-dialog[open] .research-paper {
+  #papers-dialog[data-case-ready] .research-paper {
     animation: research-paper-enter 500ms var(--stagger-ease) both;
   }
-  #papers-dialog[open] .research-paper-interaction { animation-delay: 120ms; }
-  #papers-dialog[open] .research-paper-biochemistry { animation-delay: 200ms; }
+  #papers-dialog[data-case-ready] .research-paper-interaction { animation-delay: 120ms; }
+  #papers-dialog[data-case-ready] .research-paper-biochemistry { animation-delay: 200ms; }
   @keyframes research-paper-enter {
     from { opacity: 0; translate: 0 12px; }
     to { opacity: 1; translate: 0 0; }
