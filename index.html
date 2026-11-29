@@ -6,8 +6,9 @@
   <meta name="description" content="Suzie Shu’s design portfolio and selected work in UX, UI, AI-native design, and design engineering.">
   <title>Suzie Shu — Design Portfolio</title>
   <link rel="icon" href="assets/portrait-logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=176">
-  <script src="page-loader.js?v=9" defer></script>
+  <link rel="preload" as="image" href="assets/loading-planet.svg?v=3" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css?v=178">
+  <script src="page-loader.js?v=10" defer></script>
   <script src="site-nav.js?v=3" defer></script>
   <script src="project-carousel.js?v=16" defer></script>
   <script src="project-hover.js?v=2" defer></script>
@@ -21,7 +22,7 @@
 <body id="top">
   <dialog class="site-loader" aria-label="Loading portfolio">
     <div class="site-loader-progress" role="progressbar" aria-label="Page loading progress" aria-valuenow="0">
-      <img class="site-loader-planet" src="assets/loading-planet.svg?v=2" width="36" height="24" alt="">
+      <img class="site-loader-planet" src="assets/loading-planet.svg?v=3" width="36" height="24" fetchpriority="high" alt="">
       <p class="site-loader-title">*Design Portfolio_suzie*</p>
     </div>
   </dialog>

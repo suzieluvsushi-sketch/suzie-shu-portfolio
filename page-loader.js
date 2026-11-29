@@ -17,8 +17,9 @@
   // Linear time with quadratic displacement gives constant acceleration in flight.
   const rise = "cubic-bezier(.333333, .666667, .666667, 1)";
   const fall = "cubic-bezier(.333333, 0, .666667, .333333)";
-  const images = document.querySelectorAll(".hero-backdrop img, .post-photo img, .about-script, .site-loader-planet");
-  const assets = Array.from(images, img => img.decode());
+  const planetDecoded = planet.decode();
+  const images = document.querySelectorAll(".hero-backdrop img, .post-photo img, .about-script");
+  const assets = [planetDecoded, ...Array.from(images, img => img.decode())];
   if (document.fonts) assets.push(document.fonts.ready);
 
   let completed = 0;
@@ -33,11 +34,19 @@
   root.dataset.portfolioLoading = "";
   loader.addEventListener("cancel", event => event.preventDefault());
   const revealTimer = setTimeout(() => {
+    planetDecoded.then(reveal, () => {
+      planet.style.visibility = "hidden";
+      reveal();
+    });
+  }, 180);
+  const timeout = setTimeout(finish, 7000);
+
+  function reveal() {
+    if (finished || loadedPercent === 100) return;
     revealedAt = performance.now();
     loader.showModal();
     renderProgress();
-  }, 180);
-  const timeout = setTimeout(finish, 7000);
+  }
 
   function finish() {
     if (finished) return;

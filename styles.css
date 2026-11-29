@@ -225,6 +225,7 @@ html:has(.site-loader[open]) { overflow: hidden; }
 
 .site-header-inner {
   position: relative;
+  z-index: 0;
   top: -20px;
   padding-top: 40.45px;
   min-height: 94.45px;
@@ -268,18 +269,20 @@ html:has(.site-loader[open]) { overflow: hidden; }
   }
 }
 
-@supports ((background-clip: text) or (-webkit-background-clip: text)) {
-  @media not (forced-colors: active) {
-    .nav-label {
-      /* A single text mask keeps both colors on the same antialiased edges. */
-      background-image: radial-gradient(
-        circle farthest-corner at left bottom,
-        var(--nav-hover-color) var(--nav-color-sweep, -8%),
-        #2c2624 calc(var(--nav-color-sweep, -8%) + 8%)
-      );
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
+@media (width > 690px) and (hover: hover) and (pointer: fine) {
+  @supports ((background-clip: text) or (-webkit-background-clip: text)) {
+    @media not (forced-colors: active) {
+      .nav-label {
+        /* A single text mask keeps both colors on the same antialiased edges. */
+        background-image: radial-gradient(
+          circle farthest-corner at left bottom,
+          var(--nav-hover-color) var(--nav-color-sweep, -8%),
+          #2c2624 calc(var(--nav-color-sweep, -8%) + 8%)
+        );
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
     }
   }
 }
@@ -2652,10 +2655,15 @@ html:has(.project-dialog[open]) { overflow: hidden; }
   .cursor-pair-design { left: 30px; top: 77px; }
   .cursor-pair-ux { --ux-pair-left: 396px; top: 145px; }
   .cursor-pair-research { left: 46px; top: 302px; }
-  .intro-copy { padding-top: 12px; }
-  .intro-description h1 { font-size: 1.725rem; scale: .9; transform-origin: top left; }
+  .intro-copy { padding-top: 22px; }
+  .intro-description h1 {
+    margin-inline: auto;
+    font-size: 1.725rem;
+    scale: .9;
+    transform-origin: top center;
+  }
   .intro-description p { margin-top: 13px; font-size: 1.145rem; line-height: 1.32; }
-  .about-script { left: 138px; top: -23px; width: 150px; }
+  .about-script { left: 138px; top: -23px; width: 127.5px; }
   .skill-list { --skill-block-padding: 5px; }
   .work { --project-gap: 16px; --project-row-gap: 28px; --project-content-width: calc(100cqw - 40px); padding: 44px 0; }
   .work-heading {
@@ -2673,7 +2681,8 @@ html:has(.project-dialog[open]) { overflow: hidden; }
   .project-tags li { padding-inline: 6px; min-height: 22px; }
   .contact { padding-block: 48px 40px; }
   .contact-inner { width: min(calc(100% - 40px), 430px); grid-template-columns: minmax(0, 1fr); gap: 32px; }
-  .contact-heading h2 { font-size: calc(2.411rem * .85); line-height: calc(33.189px * .85); }
+  .contact-heading { text-align: center; }
+  .contact-heading h2 { width: max-content; margin-inline: auto; font-size: calc(2.411rem * .85); line-height: calc(33.189px * .85); }
   .contact-heading h2 img { left: calc(193.36px * .85); top: calc(7.92px * .85); width: calc(26px * .85); }
   .contact-methods { row-gap: 22px; }
   .wechat-qr { width: min(100%, 270.88px); justify-self: center; }
