@@ -79,6 +79,7 @@ a:hover { text-decoration: underline; text-underline-offset: .2em; }
 }
 
 .site-loader[open] { display: grid; place-items: center; }
+.site-loader:focus-visible { outline: none; }
 html:has(.site-loader[open]) { overflow: hidden; }
 .site-loader-progress {
   --load-progress: 0%;
