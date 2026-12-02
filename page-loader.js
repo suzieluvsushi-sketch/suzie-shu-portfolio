@@ -1,8 +1,8 @@
 (() => {
-  const loader = document.querySelector(".site-loader");
-  if (typeof loader.showModal !== "function") return;
-
   const root = document.documentElement;
+  if (!root.hasAttribute("data-portfolio-loading")) return;
+
+  const loader = document.querySelector(".site-loader");
   const progress = loader.querySelector(".site-loader-progress");
   const planet = loader.querySelector(".site-loader-planet");
   const motion = matchMedia("(prefers-reduced-motion: no-preference)");
@@ -31,7 +31,6 @@
   let nextHopTimer;
   let travel;
   let hop;
-  root.dataset.portfolioLoading = "";
   loader.addEventListener("cancel", event => event.preventDefault());
   const revealTimer = setTimeout(() => {
     planetDecoded.then(reveal, () => {
@@ -39,7 +38,7 @@
       reveal();
     });
   }, 180);
-  const timeout = setTimeout(finish, 7000);
+  document.addEventListener("portfolio-ready", finish, { once: true });
 
   function reveal() {
     if (finished || loadedPercent === 100) return;
@@ -51,12 +50,13 @@
   function finish() {
     if (finished) return;
     finished = true;
+    document.removeEventListener("portfolio-ready", finish);
     clearTimeout(revealTimer);
-    clearTimeout(timeout);
     clearTimeout(nextHopTimer);
     travel?.cancel();
     hop?.cancel();
     if (loader.open) loader.close();
+    if (!root.hasAttribute("data-portfolio-loading")) return;
     delete root.dataset.portfolioLoading;
     document.dispatchEvent(new Event("portfolio-ready"));
   }
