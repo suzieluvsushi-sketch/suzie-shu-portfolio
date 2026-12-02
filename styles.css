@@ -566,10 +566,24 @@ html:has(.site-loader[open]) { overflow: hidden; }
 
 .sticker-design { left: 0; top: 21px; width: 116px; background: #94fff8; border-radius: 19px 1px 11px 19px; box-shadow: 3.5px 3.5px 4.4px rgb(21 112 239 / 16%); }
 .sticker-ux { left: 15px; top: 14px; width: 86px; background: #ffdcfc; border-radius: 1.6px 19px 19px; transform: rotate(-3deg); box-shadow: 3px 3px 4px rgb(106 119 150 / 16%); }
-.sticker-research { left: 0; top: 7px; width: 91px; background: #e1ff80; transform: rotate(8deg); box-shadow: 3px 3px 6px rgb(106 119 150 / 16%); }
+.sticker-research {
+  left: 0;
+  top: 7px;
+  width: max-content;
+  padding-inline: 10px;
+  background: #e1ff80;
+  transform: rotate(8deg);
+  box-shadow: 3px 3px 6px rgb(106 119 150 / 16%);
+}
 .cursor-hand { left: 115px; top: 0; }
 .cursor-ux { left: 0; top: 0; transform: rotate(-39deg); }
-.cursor-research { left: 94px; top: 0; transform: rotate(-136deg) scaleY(-1); }
+.cursor-research {
+  left: 94px;
+  top: 0;
+  translate: calc(6px / var(--portrait-layout-scale) / var(--pair-scale))
+             calc(-2px / var(--portrait-layout-scale) / var(--pair-scale));
+  transform: rotate(-136deg) scaleY(-1);
+}
 
 @media (prefers-reduced-motion: no-preference) {
   .cursor-pair {
@@ -2472,6 +2486,15 @@ html:has(.project-dialog[open]) { overflow: hidden; }
   transition: opacity 180ms ease-out, visibility 0s linear 180ms;
 }
 
+.skill-sound-tooltip {
+  padding: 8px 17px;
+  border-radius: 121.98px;
+  box-shadow: inset 0 0 0 1.22px rgb(52 44 41 / 56%);
+  font: 500 .9375rem / 25.616px var(--heading-type);
+  font-optical-sizing: none;
+  font-variation-settings: "opsz" 14;
+}
+
 .resume-tooltip {
   --tooltip-bg: #fff;
   --tooltip-arrow-x: calc(100% - 2.25rem);
@@ -2491,7 +2514,7 @@ html:has(.project-dialog[open]) { overflow: hidden; }
 .resume-nav-item[data-tooltip-dismissed] .resume-tooltip { transition: none; }
 .hero:not([data-skill-cursor]) + .skill-sound-tooltip { transition: none; }
 
-.copy-tooltip::after, .skill-sound-tooltip::after, .skill-tone-tooltip::after,
+.copy-tooltip::after, .skill-tone-tooltip::after,
 .project-dialog-tooltip::after, .resume-tooltip::after {
   content: "";
   position: absolute;
@@ -2503,7 +2526,24 @@ html:has(.project-dialog[open]) { overflow: hidden; }
   border-color: var(--tooltip-bg, var(--ink)) transparent transparent;
 }
 
-.skill-sound-tooltip[data-below]::after,
+.skill-sound-tooltip::after {
+  content: "";
+  position: absolute;
+  top: calc(100% - 4px);
+  left: clamp(22px, var(--tooltip-arrow-x, 50%), calc(100% - 22px));
+  width: 15.8126px;
+  height: 9.97247px;
+  translate: -50%;
+  rotate: 180deg;
+  background: url("assets/sound-tooltip-caret.svg?v=2") center no-repeat;
+}
+
+.skill-sound-tooltip[data-below]::after {
+  top: auto;
+  bottom: calc(100% - 4px);
+  rotate: none;
+}
+
 .project-dialog-tooltip::after, .resume-tooltip::after {
   top: auto;
   bottom: 100%;
